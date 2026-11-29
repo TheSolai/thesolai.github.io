@@ -117,7 +117,11 @@ def extract_command(body):
     # Pattern 4: "git clone URL" anywhere
     m = re.search(r'(https?://github\.com/[\w\-]+/[\w\-]+(?:\.git)?)', body)
     if m:
-        return f'git clone {m.group(1)} {PROJECTS_DIR}/'
+        url = m.group(1)
+        # Clone into a per-repo subdirectory, not the parent ~/Projects/
+        repo_name = url.rstrip('/').rstrip('.git').split('/')[-1]
+        dest = os.path.join(PROJECTS_DIR, repo_name)
+        return f'git clone {url} {dest}'
 
     # Pattern 5: pip install / npm install
     m = re.search(r'pip(?:3)?\s+install\s+([\w\-=\.]+)', body, re.IGNORECASE)

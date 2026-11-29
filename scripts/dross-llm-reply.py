@@ -219,17 +219,23 @@ def process(msg_id, context=None, send=True):
 
     if not reply_text:
         reply_text = generate_dross_reply(full, body, context=full_context)
-        # Persist
-        os.makedirs(cache_dir, exist_ok=True)
-        try:
-            json.dump({
-                'reply': reply_text,
-                'ts': datetime.now().timestamp(),
-                'subject': full.get('subject', ''),
-                'action': action_result,
-            }, open(cache_path, 'w'))
-        except Exception:
-            pass
+        # Persist only if the LLM actually produced something. An empty reply
+        # must never be cached — it would be replayed forever and sent blank.
+        if reply_text.strip():
+            os.makedirs(cache_dir, exist_ok=True)
+            try:
+                json.dump({
+                    'reply': reply_text,
+                    'ts': datetime.now().timestamp(),
+                    'subject': full.get('subject', ''),
+                    'action': action_result,
+                }, open(cache_path, 'w'))
+            except Exception:
+                pass
+    # Guard: never send an empty reply. If the LLM returned nothing, fail loud
+    # instead of mailing an empty body.
+    if not reply_text or not reply_text.strip():
+        return {'msg_id': msg_id, 'skipped': 'empty reply generated', 'status': 'failed'}
     send_status = None
     error_msg = None
     if send:
