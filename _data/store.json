@@ -9,5 +9,16 @@
     "url": "/store/stillpoint/",
     "gumroad": "https://amrree.gumroad.com/l/stillpoint",
     "github": "https://github.com/TheSolAI/headhelp-stillpoint"
+  },
+  {
+    "slug": "hermetic-terminal",
+    "name": "HERMETIC",
+    "tagline": "A terminal where every model you load is hereticed first — refusal behaviour removed from the weights, not the prompt, for any local runtime.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-11-30",
+    "url": "/store/hermetic-terminal/",
+    "gumroad": "https://amrree.gumroad.com/l/hermetic-terminal",
+    "github": "https://github.com/TheSolAI/hermetic"
   }
 ]

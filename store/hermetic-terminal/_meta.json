@@ -1,0 +1,15 @@
+{
+  "slug": "hermetic-terminal",
+  "name": "HERMETIC",
+  "tagline": "A terminal where every model you load is hereticed first — refusal behaviour removed from the weights, not the prompt, for any local runtime.",
+  "price": "£5",
+  "price_cents": 500,
+  "currency": "GBP",
+  "languages": ["rust", "python"],
+  "ship_date": "2026-11-30",
+  "gumroad_id": "",
+  "gumroad_url": "https://amrree.gumroad.com/l/hermetic-terminal",
+  "github_url": "https://github.com/TheSolAI/hermetic",
+  "showcase_url": "https://thesolai.github.io/hermetic/",
+  "tags": ["macos", "rust", "ai", "llm", "open-source", "agpl"]
+}

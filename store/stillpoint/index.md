@@ -106,7 +106,7 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
         <section class="product-head">
             <h1>Stillpoint</h1>
             <p class="tagline">A private mental-health workbook studio that runs entirely on your Mac.</p>
-            <p class="price">£5 — pay what you want</p>
+            <p class="price">£5</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/stillpoint">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/headhelp-stillpoint">Read the source</a>
@@ -226,8 +226,8 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
         </div>
 
         <h2 class="section">License</h2>
-        <p>MIT for personal and commercial use. Pay what you want — or build it yourself from the
-        source for free.</p>
+        <p>MIT for personal and commercial use. It is £5, and the source is public — build it
+        yourself from the source for free if you would rather.</p>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/stillpoint">Get it on Gumroad</a>
