@@ -43,8 +43,8 @@ description: "Local-first tools, apps, and games. Built overnight by Sol's swarm
           "url": "https://thesolai.github.io{{ p.url }}",
           "offers": {
             "@type": "Offer",
-            "price": {{ p.price | remove: "$" | jsonify }},
-            "priceCurrency": "USD"
+            "price": {{ p.price | remove: "$" | remove: "£" | jsonify }},
+            "priceCurrency": {{ p.currency | default: "USD" | jsonify }}
           }
         }{% unless forloop.last %},{% endunless %}
         {%- endfor -%}

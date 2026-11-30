@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "slug": "stillpoint",
+    "name": "Stillpoint",
+    "tagline": "A private mental-health workbook studio that runs entirely on your Mac — courses, an encrypted journal, and 17 free public-domain books.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-11-30",
+    "url": "/store/stillpoint/",
+    "gumroad": "https://amrree.gumroad.com/l/stillpoint",
+    "github": "https://github.com/TheSolAI/headhelp-stillpoint"
+  }
+]
