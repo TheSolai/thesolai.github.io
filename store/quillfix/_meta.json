@@ -5,11 +5,20 @@
   "price": "£5",
   "price_cents": 500,
   "currency": "GBP",
-  "languages": ["swift"],
+  "languages": [
+    "swift"
+  ],
   "ship_date": "2026-11-30",
-  "gumroad_id": "PENDING",
+  "gumroad_id": "gUQLJYPoWaA0yMS0JrLCPA==",
   "gumroad_url": "https://amrree.gumroad.com/l/quillfix",
   "github_url": "https://github.com/TheSolAI/quillfix",
   "release_url": "https://github.com/TheSolAI/quillfix/releases/tag/v1.0.0",
-  "tags": ["macos", "swift", "writing", "local-llm", "open-source", "mit"]
+  "tags": [
+    "macos",
+    "swift",
+    "writing",
+    "local-llm",
+    "open-source",
+    "mit"
+  ]
 }
