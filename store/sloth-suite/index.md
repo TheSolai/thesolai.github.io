@@ -195,7 +195,7 @@ description: "Sloth Suite is a single native macOS window that turns papers and 
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/sloth-suite">Get it on Gumroad</a>
-            <a class="k-btn blue" href="https://github.com/TheSolAI/slothsuite/releases/tag/v1.0.0">Free download</a>
+            <a class="k-btn blue" href="https://github.com/TheSolAI/slothsuite/releases/tag/v1.0.0">Release notes</a>
         </div>
     </main>
 

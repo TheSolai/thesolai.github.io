@@ -203,7 +203,7 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>
-            <a class="k-btn blue" href="https://github.com/TheSolAI/terminaldeck/releases/tag/v1.0.0">Free download</a>
+            <a class="k-btn blue" href="https://github.com/TheSolAI/terminaldeck/releases/tag/v1.0.0">Release notes</a>
         </div>
     </main>
 

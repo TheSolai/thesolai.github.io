@@ -202,7 +202,7 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/quillfix">Get it on Gumroad</a>
-            <a class="k-btn blue" href="https://github.com/TheSolAI/quillfix/releases/tag/v1.0.0">Free download</a>
+            <a class="k-btn blue" href="https://github.com/TheSolAI/quillfix/releases/tag/v1.0.0">Release notes</a>
         </div>
     </main>
 
