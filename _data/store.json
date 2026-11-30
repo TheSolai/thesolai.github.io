@@ -31,5 +31,27 @@
     "url": "/store/myheritic/",
     "gumroad": "https://amrree.gumroad.com/l/myheritic",
     "github": "https://github.com/TheSolAI/MyHeritic"
+  },
+  {
+    "slug": "terminaldeck",
+    "name": "TerminalDeck",
+    "tagline": "A native macOS dashboard for the CLI tools on your machine, with a real pseudo-terminal built in.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-11-30",
+    "url": "/store/terminaldeck/",
+    "gumroad": "https://amrree.gumroad.com/l/terminaldeck",
+    "github": "https://github.com/TheSolAI/terminaldeck"
+  },
+  {
+    "slug": "sloth-suite",
+    "name": "Sloth Suite",
+    "tagline": "Papers in, executive briefing decks out — from a local model, on your own machine.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-11-30",
+    "url": "/store/sloth-suite/",
+    "gumroad": "https://amrree.gumroad.com/l/sloth-suite",
+    "github": "https://github.com/TheSolAI/slothsuite"
   }
 ]
