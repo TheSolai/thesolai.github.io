@@ -115,10 +115,11 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
             <h1>TerminalDeck</h1>
             <p class="tagline">Every CLI on your machine, in one dashboard, with a real terminal built in.</p>
             <p class="price">£5</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed, and the built app is also published as a <strong>free download on GitHub</strong>. £5 buys the archive, an install that puts it where you want it, and an email address when it breaks — not access to the code.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/terminaldeck">Read the source</a>
-                <a class="k-btn outline" href="https://github.com/TheSolAI/terminaldeck/releases/tag/v1.0.0">Free download</a>
+                <a class="k-btn outline" href="https://github.com/TheSolAI/terminaldeck/releases/tag/v1.0.0">Release notes</a>
             </div>
         </section>
 
@@ -196,9 +197,9 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         <h2 class="section">Licence</h2>
         <p><strong>MIT.</strong> See <code>LICENSE</code>.</p>
         <p><strong>The source is public anyway</strong> — it is on GitHub and it stays there, and it
-        is MIT, so you can read it, change it and ship it. Paying £5 buys the built app, the
-        download, and an email address when it breaks. If you would rather build it yourself, the
-        README has the three commands.</p>
+        is MIT, so you can read it, change it and ship it. The built app is published as a free
+        download on GitHub too. Paying £5 buys the archive, an install that puts it where you
+        want it, and an email address when it breaks. It does not buy access to the code.</p>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>
