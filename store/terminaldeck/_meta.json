@@ -5,11 +5,21 @@
   "price": "£5",
   "price_cents": 500,
   "currency": "GBP",
-  "languages": ["python", "swift"],
+  "languages": [
+    "python",
+    "swift"
+  ],
   "ship_date": "2026-11-30",
-  "gumroad_id": "PENDING",
+  "gumroad_id": "l7dQyxIX70YCyE78ECHXZA==",
   "gumroad_url": "https://amrree.gumroad.com/l/terminaldeck",
   "github_url": "https://github.com/TheSolAI/terminaldeck",
   "release_url": "https://github.com/TheSolAI/terminaldeck/releases/tag/v1.0.0",
-  "tags": ["macos", "python", "developer-tools", "terminal", "open-source", "mit"]
+  "tags": [
+    "macos",
+    "python",
+    "developer-tools",
+    "terminal",
+    "open-source",
+    "mit"
+  ]
 }

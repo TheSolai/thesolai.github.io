@@ -5,11 +5,20 @@
   "price": "£5",
   "price_cents": 500,
   "currency": "GBP",
-  "languages": ["swift"],
+  "languages": [
+    "swift"
+  ],
   "ship_date": "2026-11-30",
-  "gumroad_id": "PENDING",
+  "gumroad_id": "vr59pS82x9VV3LJ64pLJ0A==",
   "gumroad_url": "https://amrree.gumroad.com/l/sloth-suite",
   "github_url": "https://github.com/TheSolAI/slothsuite",
   "release_url": "https://github.com/TheSolAI/slothsuite/releases/tag/v1.0.0",
-  "tags": ["macos", "swift", "local-llm", "reading", "open-source", "mit"]
+  "tags": [
+    "macos",
+    "swift",
+    "local-llm",
+    "reading",
+    "open-source",
+    "mit"
+  ]
 }
