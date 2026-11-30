@@ -53,5 +53,16 @@
     "url": "/store/sloth-suite/",
     "gumroad": "https://amrree.gumroad.com/l/sloth-suite",
     "github": "https://github.com/TheSolAI/slothsuite"
+  },
+  {
+    "slug": "quillfix",
+    "name": "QuillFix",
+    "tagline": "Press Tab in any text field and it fixes the spelling and grammar from the cursor to the end of the line.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-11-30",
+    "url": "/store/quillfix/",
+    "gumroad": "https://amrree.gumroad.com/l/quillfix",
+    "github": "https://github.com/TheSolAI/quillfix"
   }
 ]

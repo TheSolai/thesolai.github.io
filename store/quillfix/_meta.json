@@ -1,0 +1,15 @@
+{
+  "slug": "quillfix",
+  "name": "QuillFix",
+  "tagline": "A menu bar app that fixes the line you are on when you press Tab, using a model on your own machine.",
+  "price": "£5",
+  "price_cents": 500,
+  "currency": "GBP",
+  "languages": ["swift"],
+  "ship_date": "2026-11-30",
+  "gumroad_id": "PENDING",
+  "gumroad_url": "https://amrree.gumroad.com/l/quillfix",
+  "github_url": "https://github.com/TheSolAI/quillfix",
+  "release_url": "https://github.com/TheSolAI/quillfix/releases/tag/v1.0.0",
+  "tags": ["macos", "swift", "writing", "local-llm", "open-source", "mit"]
+}
