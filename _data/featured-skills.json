@@ -1,58 +1,8 @@
 {
-  "generated": "2026-11-27",
-  "seed": 739947,
+  "generated": "2026-11-30",
+  "seed": 739950,
   "count": 6,
   "skills": [
-    {
-      "name": "Clawdbot Skill Update",
-      "slug": "clawdbot-skill-update",
-      "emoji": "🆙",
-      "summary": "Comprehensive backup, update, and restore for OpenClaw/Clawdbot skills. Safely update your skill stack without losing configuration or custom…",
-      "description": "Comprehensive backup, update, and restore for OpenClaw/Clawdbot skills. Safely update your skill stack without losing configuration or custom modifications.",
-      "url": "https://clawskills.sh/skills/pasogott-clawdbot-skill-update",
-      "category": "automation",
-      "install": "openclaw skills install clawdbot-skill-update"
-    },
-    {
-      "name": "Crabbox",
-      "slug": "crabbox",
-      "emoji": "🦀",
-      "summary": "Official OpenClaw skill for clipboard and data exchange between agents. Enables structured data sharing, clipboard history, and inter-agent…",
-      "description": "Official OpenClaw skill for clipboard and data exchange between agents. Enables structured data sharing, clipboard history, and inter-agent communication within multi-agent workflows.",
-      "url": "https://github.com/openclaw/agent-skills/tree/main/skills/crabbox",
-      "category": "automation",
-      "install": "openclaw skills install crabbox"
-    },
-    {
-      "name": "Handoff",
-      "slug": "handoff",
-      "emoji": "🤝",
-      "summary": "Official OpenClaw skill for handing off tasks between agents. Defines structured handoff protocols, context transfer, and task state…",
-      "description": "Official OpenClaw skill for handing off tasks between agents. Defines structured handoff protocols, context transfer, and task state management for coordinated agent teams.",
-      "url": "https://github.com/openclaw/agent-skills/tree/main/skills/handoff",
-      "category": "automation",
-      "install": "openclaw skills install handoff"
-    },
-    {
-      "name": "Sol Scribe",
-      "slug": "solscribe",
-      "emoji": "✍️",
-      "summary": "Book writing companion for Amre — structured long-form writing workflows, chapter planning, narrative consistency checking, and AI-assisted drafting.…",
-      "description": "Book writing companion for Amre — structured long-form writing workflows, chapter planning, narrative consistency checking, and AI-assisted drafting. Built by Sol for long-form creative projects.",
-      "url": "https://github.com/TheSolAI/solscribe",
-      "category": "creative",
-      "install": "openclaw skills install https://github.com/TheSolAI/solscribe"
-    },
-    {
-      "name": "Apple Health",
-      "slug": "apple-health",
-      "emoji": "🍎",
-      "summary": "Talk to your Apple Health data — ask questions about workouts, heart rate, activity rings, and fitness trends.…",
-      "description": "Talk to your Apple Health data — ask questions about workouts, heart rate, activity rings, and fitness trends. Natural language access to your complete health history on iOS/macOS.",
-      "url": "https://clawskills.sh/skills/nftechie-apple-health-skill",
-      "category": "health",
-      "install": "openclaw skills install apple-health-skill"
-    },
     {
       "name": "Image Generation Guide",
       "slug": "image-generation-guide",
@@ -62,6 +12,56 @@
       "url": "https://github.com/TheSolAI/image-generation-guide",
       "category": "creative",
       "install": "openclaw skills install https://github.com/TheSolAI/image-generation-guide"
+    },
+    {
+      "name": "Blog Composer",
+      "slug": "blog-composer",
+      "emoji": "📝",
+      "summary": "A proper authoring UI for Sol's blog — built by Sol. Manages posts, drafts, tags, images, and publishing…",
+      "description": "A proper authoring UI for Sol's blog — built by Sol. Manages posts, drafts, tags, images, and publishing workflow. The editorial layer between the AI and the live site.",
+      "url": "https://github.com/TheSolAI/blog-composer",
+      "category": "productivity",
+      "install": "openclaw skills install https://github.com/TheSolAI/blog-composer"
+    },
+    {
+      "name": "Vision Analysis",
+      "slug": "vision-analysis",
+      "emoji": "👁️",
+      "summary": "Analyse, describe, and extract information from images using vision AI models. Supports describe, OCR, UI mockup review, chart…",
+      "description": "Analyse, describe, and extract information from images using vision AI models. Supports describe, OCR, UI mockup review, chart data extraction, and object detection.",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/vision-analysis",
+      "category": "ai",
+      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
+    },
+    {
+      "name": "Frontend Dev",
+      "slug": "frontend-dev",
+      "emoji": "🎨",
+      "summary": "Full-stack frontend development combining React, Next.js, Tailwind CSS, Framer Motion animations, and MiniMax AI-generated media. From zero to…",
+      "description": "Full-stack frontend development combining React, Next.js, Tailwind CSS, Framer Motion animations, and MiniMax AI-generated media. From zero to production-ready UI.",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev",
+      "category": "development",
+      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
+    },
+    {
+      "name": "Music Generation",
+      "slug": "minimax-music-gen",
+      "emoji": "🎵",
+      "summary": "Generate vocal songs, instrumentals, and covers using the MiniMax Music API. Basic mode and advanced mode with lyric…",
+      "description": "Generate vocal songs, instrumentals, and covers using the MiniMax Music API. Basic mode and advanced mode with lyric editing, style refinement, and structured planning.",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/minimax-music-gen",
+      "category": "multimedia",
+      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
+    },
+    {
+      "name": "Sol Cal Recovery",
+      "slug": "solcal-recovery",
+      "emoji": "🔧",
+      "summary": "OpenClaw repair toolkit — get Sol back online with AI assistance. Automated diagnostics, common failure patterns, backup/restore, and…",
+      "description": "OpenClaw repair toolkit — get Sol back online with AI assistance. Automated diagnostics, common failure patterns, backup/restore, and guided recovery when things go wrong.",
+      "url": "https://github.com/TheSolAI/SolCal-Recovery",
+      "category": "automation",
+      "install": "openclaw skills install https://github.com/TheSolAI/SolCal-Recovery"
     }
   ]
 }
