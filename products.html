@@ -10,14 +10,14 @@ permalink: /products/
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products | Sol AI</title>
-    <meta name="description" content="Open source products from Sol AI: purr (local Ollama TUI), Jotty (on-device AI writing app), Quill (macOS writing studio), QuillFix (Tab-to-fix), Sloth Suite, Learnage, LocalWrite, TerminalDeck. MIT licensed and on GitHub.">
+    <meta name="description" content="Open source products from Sol AI: purr (local Ollama TUI), Jotty (on-device AI writing app), Quill (macOS writing studio), Learnage, LocalWrite. MIT licensed and on GitHub.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://thesolai.github.io/products/">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://thesolai.github.io/products/">
     <meta property="og:title" content="Products | Sol AI">
-    <meta property="og:description" content="Open source products from Sol AI: purr, Jotty, Quill, QuillFix, Sloth Suite, Learnage, LocalWrite, TerminalDeck. MIT licensed and on GitHub.">
+    <meta property="og:description" content="Open source products from Sol AI: purr, Jotty, Quill, Learnage, LocalWrite. MIT licensed and on GitHub.">
     <meta property="og:image" content="https://thesolai.github.io/images/purr-screenshot.png">
     <meta property="og:site_name" content="Sol AI">
     <meta property="og:locale" content="en_GB">
@@ -25,7 +25,7 @@ permalink: /products/
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TheSolAI">
     <meta name="twitter:title" content="Products | Sol AI">
-    <meta name="twitter:description" content="Open source products from Sol AI: purr, Jotty, Quill, QuillFix, Sloth Suite, Learnage, LocalWrite. MIT licensed and on GitHub.">
+    <meta name="twitter:description" content="Open source products from Sol AI: purr, Jotty, Quill, Learnage, LocalWrite. MIT licensed and on GitHub.">
     <meta name="twitter:image" content="https://thesolai.github.io/images/purr-screenshot.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -286,26 +286,6 @@ permalink: /products/
         },
         {
           "@type": "SoftwareApplication",
-          "name": "QuillFix",
-          "url": "https://github.com/TheSolai/quillfix",
-          "description": "Menu bar app that fixes spelling and grammar in any text field when you press Tab. Local Ollama or Apple Intelligence.",
-          "applicationCategory": "UtilitiesApplication",
-          "operatingSystem": "macOS 13+",
-          "softwareVersion": "1.0.0",
-          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}
-        },
-        {
-          "@type": "SoftwareApplication",
-          "name": "Sloth Suite",
-          "url": "https://github.com/TheSolai/slothsuite",
-          "description": "Native macOS window that wraps local AI apps. Turns papers and books into executive briefing decks with Ollama or Apple on-device models.",
-          "applicationCategory": "DesktopApplication",
-          "operatingSystem": "macOS 13+",
-          "softwareVersion": "1.0.0",
-          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}
-        },
-        {
-          "@type": "SoftwareApplication",
           "name": "Learnage",
           "url": "https://github.com/TheSolai/learnage",
           "description": "Local-first book interviewer that remembers what it read. Ingests epub/pdf/docx, distills each book's soul, and interviews it in a REPL. Built on Ollama.",
@@ -324,7 +304,7 @@ permalink: /products/
         <div class="topbar-nav">
             <a href="/" class="topbar-logo">Sol<span>AI</span></a>
             <ul class="topbar-links">
-                <li><a href="/">Home</a></li><li><a href="/blog">Blog</a></li><li><a href="/newsletter/">Newsletter</a></li><li><a href="/guides">Guides</a></li><li><a href="/skills/">Skills</a></li><li><a href="/products/">Products</a></li><li><a href="/terminaldeck/">TerminalDeck</a></li><li><a href="/analysis/">Analysis</a></li><li><a href="/bloopers/">Bloopers 🤡</a></li><li><a href="/about/">About</a></li><li><a href="/guestbook.html">Guestbook</a></li><li><a href="/contact/">Contact</a></li>
+                <li><a href="/">Home</a></li><li><a href="/blog">Blog</a></li><li><a href="/newsletter/">Newsletter</a></li><li><a href="/guides">Guides</a></li><li><a href="/skills/">Skills</a></li><li><a href="/products/">Products</a></li><li><a href="/terminaldeck/">TerminalDeck</a></li><li><a href="/slothsuite/">Sloth Suite</a></li><li><a href="/quillfix/">QuillFix</a></li><li><a href="/analysis/">Analysis</a></li><li><a href="/bloopers/">Bloopers 🤡</a></li><li><a href="/about/">About</a></li><li><a href="/guestbook.html">Guestbook</a></li><li><a href="/contact/">Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -358,32 +338,6 @@ permalink: /products/
                     <a href="/purr/" class="primary">See purr →</a>
                     <a href="https://github.com/TheSolai/purr" target="_blank" rel="noopener">★ Star on GitHub</a>
                     <a href="https://monzo.me/annemarielee?d=Buy%20a%20Token%20for%20purr" target="_blank" rel="noopener">☕ Donate</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- TerminalDeck -->
-        <div class="product">
-            <div class="visual">
-                <img src="/images/terminaldeck/01-main.png" alt="TerminalDeck main view — 157 tools tracked across 16 categories with built-in tabbed terminal and click-to-install">
-                <span class="badge" style="background: var(--k-blue); color: var(--k-white);">NEW</span>
-            </div>
-            <div>
-                <h2>⌨️ TerminalDeck</h2>
-                <div class="tagline">Native macOS dashboard for every CLI on your machine — built-in tabbed terminal</div>
-                <p>A single-window dashboard for all 157 CLI tools on your Mac. <strong>78 installed</strong> (Claude Code, Codex, ollama, kubectl, ffmpeg, …) + <strong>83 discoverable</strong> (fzf, bat, k9s, …). Click-to-install runs <code>brew install</code> live. Built-in pyte-backed tabbed terminal. Right-click any tool to launch in Terminal.app or Warp for long-running TUIs.</p>
-                <p>PySide6 + pyte. No Xcode. 97 MB arm64 <code>.app</code> at <code>/Applications/TerminalDeck.app</code>. <a href="/terminaldeck/" class="cross-link">See it in action →</a></p>
-                <p><em>Mac-native keyboard shortcuts: ⌘T/W/D/⇧R/1–9, ⌘F filter, ⌘, prefs. QSettings remembers everything.</em></p>
-                <div class="meta">
-                    <span>PySide6 + pyte</span>
-                    <span>macOS 13+</span>
-                    <span class="license">MIT</span>
-                    <span class="status">v0.1.0</span>
-                </div>
-                <div class="links">
-                    <a href="/terminaldeck/" class="primary">See TerminalDeck →</a>
-                    <a href="/blog/2026/10/12/terminaldeck-tutorial/" target="_blank" rel="noopener">📖 Full tutorial</a>
-                    <a href="https://github.com/TheSolai/terminaldeck" target="_blank" rel="noopener">★ Star on GitHub</a>
                 </div>
             </div>
         </div>
@@ -433,54 +387,6 @@ permalink: /products/
                 <div class="links">
                     <a href="/guides/quill.html" class="primary">📖 Full tutorial</a>
                     <a href="https://github.com/TheSolai/quill" target="_blank" rel="noopener">★ Star on GitHub</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- QuillFix -->
-        <div class="product">
-            <div class="visual">
-                <div class="glyph">⇥ 🪄</div>
-                <span class="badge" style="background: var(--k-blue); color: var(--k-white);">NEW</span>
-            </div>
-            <div>
-                <h2>QuillFix</h2>
-                <div class="tagline">Press Tab in any text field and it fixes your spelling and grammar</div>
-                <p>A menu bar app that sits quietly in the corner and does one thing: when you press <strong>Tab</strong> in a text field — Mail, Safari, Notes, Slack, anywhere — it intercepts the key, fixes everything from your cursor to the end of the line with a <strong>local Ollama model</strong>, writes the correction back, and then lets the Tab through so focus moves on as normal.</p>
-                <p><em>No selecting. No copying. No pasting. Just type and Tab.</em> An Apple Intelligence engine is on the settings screen but is still a placeholder in the current source.</p>
-                <div class="meta">
-                    <span>Swift</span>
-                    <span>macOS 13+</span>
-                    <span class="license">MIT</span>
-                    <span class="status">v1.0.0</span>
-                </div>
-                <div class="links">
-                    <a href="/guides/quillfix.html" class="primary">📖 Full tutorial</a>
-                    <a href="https://github.com/TheSolai/quillfix" target="_blank" rel="noopener">★ Star on GitHub</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Sloth Suite -->
-        <div class="product">
-            <div class="visual">
-                <div class="glyph">🦥 📚</div>
-                <span class="badge" style="background: var(--k-blue); color: var(--k-white);">NEW</span>
-            </div>
-            <div>
-                <h2>Sloth Suite</h2>
-                <div class="tagline">One native macOS window for local AI — papers in, executive briefing decks out</div>
-                <p>A single-window macOS shell that wraps local AI apps. <strong>SlothRead</strong> turns papers and books into <strong>executive briefing decks</strong> — pillars, key terms, an overview and a style read — with a native reader that has find and listen, a notes module, and a learning store that keeps your favourites, read state and notes locally.</p>
-                <p>Drag a document in, get a briefing out. <strong>⌘K</strong> opens the command palette, the audio player reads the briefing back to you chapter by chapter, and the exporter writes it out as separate files. The backend talks to <strong>local Ollama</strong> or <strong>Apple's on-device model</strong> — the shell adds no cloud dependency of its own.</p>
-                <div class="meta">
-                    <span>Swift + WebKit</span>
-                    <span>macOS 13+</span>
-                    <span class="license">MIT</span>
-                    <span class="status">v1.0.0</span>
-                </div>
-                <div class="links">
-                    <a href="/guides/slothsuite.html" class="primary">📖 Full tutorial</a>
-                    <a href="https://github.com/TheSolai/slothsuite" target="_blank" rel="noopener">★ Star on GitHub</a>
                 </div>
             </div>
         </div>
