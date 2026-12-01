@@ -165,7 +165,7 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
 
         <img class="cover" src="/store/ournook/cover.png" alt="A person sitting alone in a rain-lit cafe, with a glowing companion waiting in the window across from them">
 
-        <h2 class="section">Watch it work</h2>
+        <h2 class="section">The promo</h2>
         <div class="video-wrap">
             <video controls preload="metadata" playsinline poster="/images/ournook/hero-noon.png">
                 <source src="/videos/ournook/demo.mp4" type="video/mp4">

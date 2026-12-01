@@ -97,9 +97,9 @@ images/*
 !images/ournook/
 !images/jotty/
 !images/stillpoint/
-!images/hermetic/
+!images/hermetic-terminal/
 !images/myheritic/
-!images/slothsuite/
+!images/sloth-suite/
 !images/quillfix/
 
 # ── Blog Content ─────────────────────────────

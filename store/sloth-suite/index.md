@@ -160,7 +160,7 @@ description: "Sloth Suite is a single native macOS window that turns papers and 
 
         <h2 class="section">Watch it work</h2>
         <div class="video-wrap">
-            <video controls preload="metadata" playsinline poster="/images/slothsuite/video-poster.png">
+            <video controls preload="metadata" playsinline poster="/images/sloth-suite/video-poster.png">
                 <source src="/videos/sloth-suite/demo.mp4" type="video/mp4">
                 Your browser cannot play this video. <a href="/videos/sloth-suite/demo.mp4">Download the demo instead.</a>
             </video>

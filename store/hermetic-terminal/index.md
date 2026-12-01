@@ -162,7 +162,7 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
 
         <h2 class="section">Watch it work</h2>
         <div class="video-wrap">
-            <video controls preload="metadata" playsinline poster="/images/hermetic/video-poster.png">
+            <video controls preload="metadata" playsinline poster="/images/hermetic-terminal/video-poster.png">
                 <source src="/videos/hermetic/demo.mp4" type="video/mp4">
                 Your browser cannot play this video. <a href="/videos/hermetic/demo.mp4">Download the demo instead.</a>
             </video>
