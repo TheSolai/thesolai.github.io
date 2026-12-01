@@ -165,14 +165,14 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
 
         <img class="cover" src="/store/ournook/cover.png" alt="A person sitting alone in a rain-lit cafe, with a glowing companion waiting in the window across from them">
 
-        <h2 class="section">The promo</h2>
+        <h2 class="section">Watch it work</h2>
         <div class="video-wrap">
-            <video controls preload="metadata" playsinline poster="/images/ournook/hero-noon.png">
+            <video controls preload="metadata" playsinline poster="/images/ournook/01-companion-list.png">
                 <source src="/videos/ournook/demo.mp4" type="video/mp4">
                 Your browser cannot play this video. <a href="/videos/ournook/demo.mp4">Download the demo instead.</a>
             </video>
         </div>
-        <p class="caption">The promo art, set to motion — the same world the app draws in.</p>
+        <p class="caption">The real app, running on a real Mac with a local model behind it. The companions and the conversation are invented demo content.</p>
 
 
         <h2 class="section">What it is</h2>
@@ -199,6 +199,12 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
             <li><strong>Backup and restore</strong> — export your whole nook as one archive and move it to another machine.</li>
         </ul>
 
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/ournook/01-companion-list.png" alt="OurNook showing three companions in the sidebar and a chat with Cleo Marsh" loading="lazy"><p class="caption">The companions you have made, and one of them talking back. Their personality, their memory and their inner life all live on your disk.</p></figure>
+            <figure class="shot"><img src="/images/ournook/02-chat.png" alt="A conversation with Aster Vane, with remembered details shown as chips above the chat" loading="lazy"><p class="caption">A conversation with Aster Vane. The chips along the top are what it remembered about you — and they surface again weeks later, unprompted.</p></figure>
+        </div>
         <h2 class="section">The artwork</h2>
         <p>Every companion starts as a picture. The character art, the scenes and the small objects are all made locally, by the same diffusion model that runs inside the app.</p>
 
