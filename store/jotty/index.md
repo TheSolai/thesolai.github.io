@@ -3,7 +3,7 @@ layout: none
 title: "Jotty"
 slug: jotty
 date: 2026-12-01
-price: £5
+price: £15
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/jotty
 cover: /store/jotty/cover.png
@@ -140,8 +140,8 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         <section class="product-head">
             <h1>Jotty</h1>
             <p class="tagline">The writing app where the AI is on your side of the screen — and your manuscript never leaves the machine.</p>
-            <p class="price">£5</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. The source is MIT and stays public — £5 buys the built app and an email address when it breaks.</p>
+            <p class="price">£15</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. The source is MIT and stays public — £15 buys the built app and an email address when it breaks.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/jotty/">See it in action</a>
@@ -209,10 +209,10 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         </div>
 
         <h2 class="section">Licence</h2>
-        <p><strong>MIT, and the source is public anyway.</strong> It is on GitHub and it stays there, so you can read it, change it and ship it yourself. <strong>What £5 buys</strong> — the built app, a download that installs itself, automatic updates you are told about, a receipt, and an email address when it breaks. It does not buy access to the code.</p>
+        <p><strong>MIT, and the source is public anyway.</strong> It is on GitHub and it stays there, so you can read it, change it and ship it yourself. <strong>What £15 buys</strong> — the built app, a download that installs itself, automatic updates you are told about, a receipt, and an email address when it breaks. It does not buy access to the code.</p>
 
         <div class="actions" style="margin-top: 3rem;">
-            <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad — £5</a>
+            <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad — £15</a>
             <a class="k-btn outline" href="https://github.com/TheSolAI/jotty/releases/tag/v1.0.0">Source archive</a>
         </div>
     </main>

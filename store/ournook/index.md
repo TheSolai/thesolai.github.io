@@ -3,7 +3,7 @@ layout: none
 title: "OurNook"
 slug: ournook
 date: 2026-12-01
-price: £5
+price: £39
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/ournook
 cover: /store/ournook/cover.png
@@ -140,8 +140,8 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
         <section class="product-head">
             <h1>OurNook</h1>
             <p class="tagline">An AI companion that lives on your machine — with real memory, a real personality and pictures it draws itself.</p>
-            <p class="price">£5</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. There is a £10 tier that funds development directly and gets your name in the credits.</p>
+            <p class="price">£39</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. There is a £49 supporter tier that funds development directly and gets your name in the credits.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/ournook">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/OurNook/">See it in action</a>
@@ -212,11 +212,11 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
 
         <h2 class="section">Licence</h2>
         <p><strong>Source-available, personal use.</strong> The code is on GitHub under the Source-Available Personal Use Licence v1.0 — you can read it, run it, customise your own companions, and move them between your own machines. Commercial use and redistribution are not covered by that licence.</p>
-        <p><strong>What £5 buys</strong> — the built app, automatic delivery and a receipt, every future update, and an email address when it breaks. There is a £10 tier that funds development directly and gets your name in the credits.</p>
+        <p><strong>What £39 buys</strong> — the built app, automatic delivery and a receipt, every future update, and an email address when it breaks. There is a £49 supporter tier that funds development directly and gets your name in the credits.</p>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/ournook">Get it on Gumroad</a>
-            <a class="k-btn outline" href="https://amrree.gumroad.com/l/ournook-support">£10 with support</a>
+            <a class="k-btn outline" href="https://amrree.gumroad.com/l/ournook-support">£49 with support</a>
         </div>
     </main>
 

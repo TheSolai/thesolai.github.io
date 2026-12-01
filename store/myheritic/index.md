@@ -3,7 +3,7 @@ layout: none
 title: "MyHeritic"
 slug: myheritic
 date: 2026-11-30
-price: £5
+price: £9
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/myheritic
 cover: /store/myheritic/cover.png
@@ -136,7 +136,7 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
         <section class="product-head">
             <h1>MyHeritic</h1>
             <p class="tagline">A 26-tool autonomous agent for your local models.</p>
-            <p class="price">£5</p>
+            <p class="price">£9</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/myheritic">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/MyHeritic">Read the source</a>
@@ -246,7 +246,7 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
         convergence pipeline and the interface around it. The GGUF converters are from
         <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> and are MIT licensed.</p>
         <p><strong>The source is public either way</strong> — it is on GitHub and it stays there.
-        Paying £5 buys the archive, the install, and an email address when it breaks. It does not
+        Paying £9 buys the archive, the install, and an email address when it breaks. It does not
         buy access to the code.</p>
 
         <div class="actions" style="margin-top: 3rem;">

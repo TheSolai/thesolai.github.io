@@ -3,7 +3,7 @@ layout: none
 title: "HERMETIC"
 slug: hermetic-terminal
 date: 2026-11-30
-price: £5
+price: £9
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/hermetic-terminal
 cover: /store/hermetic-terminal/cover.png
@@ -136,7 +136,7 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
         <section class="product-head">
             <h1>HERMETIC</h1>
             <p class="tagline">A terminal where every model you load is hereticed first.</p>
-            <p class="price">£5</p>
+            <p class="price">£9</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/hermetic-terminal">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/hermetic">Read the source</a>
@@ -272,7 +272,7 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
         <p>AGPL-3.0-or-later, because the engine is. The bridge carries the same licence, and
         upstream Heretic is vendored under <code>engine/heretic/</code> and run unmodified.</p>
         <p><strong>The source is public either way</strong> — it is on GitHub and it stays there.
-        Paying £5 buys the prebuilt binaries, an install that puts them where you want them, and an
+        Paying £9 buys the prebuilt binaries, an install that puts them where you want them, and an
         email address when it breaks. It does not buy access to the code.</p>
 
         <div class="actions" style="margin-top: 3rem;">

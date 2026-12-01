@@ -2,8 +2,8 @@
   "slug": "terminaldeck",
   "name": "TerminalDeck",
   "tagline": "A native macOS dashboard for the CLI tools on your machine, with a real pseudo-terminal built in. No Xcode, no Python, no virtualenv.",
-  "price": "£5",
-  "price_cents": 500,
+  "price": "£9",
+  "price_cents": 900,
   "currency": "GBP",
   "languages": [
     "python",

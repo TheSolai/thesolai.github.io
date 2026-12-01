@@ -3,7 +3,7 @@ layout: none
 title: "TerminalDeck"
 slug: terminaldeck
 date: 2026-11-30
-price: £5
+price: £9
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/terminaldeck
 cover: /store/terminaldeck/cover.png
@@ -136,8 +136,8 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         <section class="product-head">
             <h1>TerminalDeck</h1>
             <p class="tagline">Every CLI on your machine, in one dashboard, with a real terminal built in.</p>
-            <p class="price">£5</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £5 buys the built app, an install that puts it where you want it, and an email address when it breaks — not access to the code, which is public on GitHub.</p>
+            <p class="price">£9</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £9 buys the built app, an install that puts it where you want it, and an email address when it breaks — not access to the code, which is public on GitHub.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/terminaldeck">Read the source</a>
@@ -229,7 +229,7 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         <p><strong>MIT.</strong> See <code>LICENSE</code>.</p>
         <p><strong>The source is public anyway</strong> — it is on GitHub and it stays there, and it
         is MIT, so you can read it, change it and ship it. The release carries the source;
-        the prebuilt app is what you are buying. Paying £5 buys the built app, an install that
+        the prebuilt app is what you are buying. Paying £9 buys the built app, an install that
         puts it where you want it, and an email address when it breaks. It does not buy access
         to the code.</p>
 
