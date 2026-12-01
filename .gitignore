@@ -94,6 +94,7 @@ backup/
 media/
 images/
 !images/terminaldeck/
+!images/ournook/
 
 # ── Blog Content ─────────────────────────────
 blog/content/

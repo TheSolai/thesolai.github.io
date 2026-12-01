@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Create a Gumroad product, attach a file, set the cover, and publish.
+
+The flow, in the order that works:
+
+  1. POST /v2/products            create the listing
+  2. POST /v2/files/presign       ask for the upload URLs
+  3. PUT  the bytes to each URL, keeping the ETag
+  4. POST /v2/files/complete      get the canonical file URL
+  5. POST /v2/products/:id        attach the file
+  6. POST /v2/products/:id/covers set the cover from a public URL
+  7. POST /v2/products/:id/thumbnail
+  8. PATCH /v2/products/:id       re-assert every field
+  9. PUT  /v2/products/:id/enable publish
+
+Step 8 is not optional. Attaching a file is a full replacement of the
+product, so any field the request does not carry is reset to its default
+— which is how a £5 product silently becomes £0 with pay-what-you-want
+turned on. The PATCH puts the price, the currency, the description, the
+category and the tags back, and only touches the fields it sends.
+
+Usage:
+    python3 scripts/create-gumroad-product.py <spec.json>
+"""
+
+from __future__ import annotations
+
+import json
+import pathlib
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+API = "https://api.gumroad.com/v2"
+CONFIG = pathlib.Path.home() / ".config/gumroad/config.json"
+
+
+def token() -> str:
+    return json.loads(CONFIG.read_text(encoding="utf-8"))["access_token"]
+
+
+def call(method: str, path: str, access: str, fields: dict | None = None) -> dict:
+    body = urllib.parse.urlencode(fields, doseq=True).encode("utf-8") if fields is not None else None
+    request = urllib.request.Request(
+        f"{API}{path}",
+        data=body,
+        method=method,
+        headers={
+            "Authorization": f"Bearer {access}",
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            return json.loads(response.read())
+    except urllib.error.HTTPError as error:
+        detail = error.read().decode("utf-8", "replace")[:400]
+        raise SystemExit(f"{method} {path} failed: HTTP {error.code} — {detail}")
+
+
+def upload_file(access: str, path: pathlib.Path) -> str:
+    size = path.stat().st_size
+    print(f"  uploading {path.name} ({size:,} bytes)")
+    presigned = call(
+        "POST",
+        "/files/presign",
+        access,
+        {"filename": path.name, "file_size": size},
+    )
+    if not presigned.get("success"):
+        raise SystemExit(f"presign failed: {presigned}")
+
+    etags: list[str] = []
+    with path.open("rb") as handle:
+        for part in presigned["parts"]:
+            chunk = handle.read(100 * 1024 * 1024)
+            request = urllib.request.Request(part["presigned_url"], data=chunk, method="PUT")
+            with urllib.request.urlopen(request, timeout=600) as response:
+                etags.append(response.headers.get("ETag", "").strip('"'))
+
+    fields = {
+        "upload_id": presigned["upload_id"],
+        "key": presigned["key"],
+    }
+    for index, etag in enumerate(etags, start=1):
+        fields["parts[][part_number]"] = index
+        fields["parts[][etag]"] = etag
+
+    completed = call("POST", "/files/complete", access, fields)
+    if not completed.get("success"):
+        raise SystemExit(f"complete failed: {completed}")
+    print(f"  file url: {completed['file_url']}")
+    return completed["file_url"]
+
+
+def main() -> int:
+    if len(sys.argv) != 2:
+        print(__doc__.strip())
+        return 1
+
+    spec = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+    access = token()
+
+    name = spec["name"]
+    permalink = spec["permalink"]
+    price = spec["price"]
+    description = spec["description"]
+    if len(description) > 2000:
+        raise SystemExit(f"description is {len(description)} characters, over the 2000 limit")
+
+    product_fields = {
+        "name": name,
+        "price": price,
+        "price_currency_type": spec.get("currency", "gbp"),
+        "custom_permalink": permalink,
+        "description": description,
+        "category": spec.get("category", "other"),
+        "published": "false",
+    }
+    for tag in spec.get("tags", []):
+        product_fields["tags[]"] = tag
+
+    print(f"==> creating {name}")
+    created = call("POST", "/products", access, product_fields)
+    if not created.get("success"):
+        raise SystemExit(f"create failed: {created}")
+    product = created["product"]
+    product_id = product["id"]
+    print(f"  id {product_id}  permalink {product.get('custom_permalink')}")
+
+    quoted = urllib.parse.quote(product_id, safe="")
+
+    file_path = pathlib.Path(spec["file"])
+    file_url = upload_file(access, file_path)
+
+    print("==> attaching the file")
+    attach_fields = dict(product_fields)
+    attach_fields["published"] = "false"
+    attach_fields["files[][url]"] = file_url
+    attach_fields["files[][name]"] = spec.get("file_name", file_path.name)
+    call("POST", f"/products/{quoted}", access, attach_fields)
+
+    # Re-assert, because attaching is a full replacement.
+    print("==> re-asserting the fields")
+    patch_fields = {
+        "name": name,
+        "price": price,
+        "price_currency_type": spec.get("currency", "gbp"),
+        "customizable_price": "false",
+        "custom_permalink": permalink,
+        "description": description,
+        "category": spec.get("category", "other"),
+    }
+    for tag in spec.get("tags", []):
+        patch_fields["tags[]"] = tag
+    call("PATCH", f"/products/{quoted}", access, patch_fields)
+
+    if spec.get("cover_url"):
+        print("==> cover")
+        result = call("POST", f"/products/{quoted}/covers", access, {"url": spec["cover_url"]})
+        if not result.get("success"):
+            raise SystemExit(f"cover failed: {result}")
+    if spec.get("thumbnail_url"):
+        print("==> thumbnail")
+        result = call("POST", f"/products/{quoted}/thumbnail", access, {"url": spec["thumbnail_url"]})
+        if not result.get("success"):
+            raise SystemExit(f"thumbnail failed: {result}")
+
+    # Verify before publishing.
+    final = call("GET", f"/products/{quoted}", access)["product"]
+    problems = []
+    if final.get("price") != price:
+        problems.append(f"price is {final.get('price')}, expected {price}")
+    if final.get("currency") != spec.get("currency", "gbp"):
+        problems.append(f"currency is {final.get('currency')}")
+    if final.get("customizable_price"):
+        problems.append("pay-what-you-want is on")
+    if not final.get("main_cover_id"):
+        problems.append("no cover")
+    if not final.get("files"):
+        problems.append("no file attached")
+    if final.get("description") != description:
+        problems.append("the description did not save")
+    if problems:
+        raise SystemExit("verification failed:\n  - " + "\n  - ".join(problems))
+
+    if spec.get("publish", True):
+        print("==> publishing")
+        call("PUT", f"/products/{quoted}/enable", access, {})
+
+    final = call("GET", f"/products/{quoted}", access)["product"]
+    print()
+    print(f"{final['name']}")
+    print(f"  id           {final['id']}")
+    print(f"  url          {final.get('short_url')}")
+    print(f"  price        {final.get('formatted_price')}  ({final.get('price')} {final.get('currency')})")
+    print(f"  published    {final.get('published')}")
+    print(f"  pwy          {final.get('customizable_price')}")
+    print(f"  category     {final.get('category')}")
+    print(f"  tags         {final.get('tags')}")
+    print(f"  cover        {bool(final.get('main_cover_id'))}")
+    print(f"  file         {[(f.get('name'), f.get('size')) for f in (final.get('files') or [])]}")
+    print(f"  description  {len(final.get('description') or '')} chars")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

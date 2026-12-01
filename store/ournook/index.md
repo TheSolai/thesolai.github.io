@@ -179,15 +179,15 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
         <p>Every companion starts as a picture. The character art, the scenes and the small objects are all made locally, by the same diffusion model that runs inside the app.</p>
 
         <div class="shot">
-            <img src="/store/ournook/media/hero-ai-companion.png" alt="A person sitting alone in a rain-lit cafe, with a glowing companion waiting in the window across from them" loading="lazy">
+            <img src="/images/ournook/hero-ai-companion.png" alt="A person sitting alone in a rain-lit cafe, with a glowing companion waiting in the window across from them" loading="lazy">
             <p class="caption">The whole idea of the app in one picture: it is right there, and it is not anywhere else.</p>
         </div>
         <div class="shot">
-            <img src="/store/ournook/media/feature-memory.png" alt="A pale gold book with a soft blue brain on its cover" loading="lazy">
+            <img src="/images/ournook/feature-memory.png" alt="A pale gold book with a soft blue brain on its cover" loading="lazy">
             <p class="caption">Memory — facts you add, kept where they can surface three weeks later without being asked for.</p>
         </div>
         <div class="shot">
-            <img src="/store/ournook/media/feature-imagery.png" alt="A photographic portrait generated on a local machine" loading="lazy">
+            <img src="/images/ournook/feature-imagery.png" alt="A photographic portrait generated on a local machine" loading="lazy">
             <p class="caption">Imagery — real portraits and scenes. Not AI clipart. Local diffusion, in seconds.</p>
         </div>
 
