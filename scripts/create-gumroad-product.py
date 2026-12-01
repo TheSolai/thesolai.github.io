@@ -118,28 +118,49 @@ def main() -> int:
         "category": spec.get("category", "other"),
         "published": "false",
     }
-    for tag in spec.get("tags", []):
-        product_fields["tags[]"] = tag
+    # A list value, not a repeated assignment: urlencode with doseq expands
+    # it into tags[]=one&tags[]=two. Assigning the key in a loop keeps only
+    # the last tag.
+    if spec.get("tags"):
+        product_fields["tags[]"] = list(spec["tags"])
 
     print(f"==> creating {name}")
-    created = call("POST", "/products", access, product_fields)
-    if not created.get("success"):
-        raise SystemExit(f"create failed: {created}")
-    product = created["product"]
-    product_id = product["id"]
-    print(f"  id {product_id}  permalink {product.get('custom_permalink')}")
+    existing_id = spec.get("product_id")
+    if existing_id:
+        product_id = existing_id
+        print(f"  using the existing product {product_id}")
+    else:
+        created = call("POST", "/products", access, product_fields)
+        if not created.get("success"):
+            raise SystemExit(f"create failed: {created}")
+        product = created["product"]
+        product_id = product["id"]
+        print(f"  id {product_id}  permalink {product.get('custom_permalink')}")
 
     quoted = urllib.parse.quote(product_id, safe="")
 
-    file_path = pathlib.Path(spec["file"])
-    file_url = upload_file(access, file_path)
+    file_url = spec.get("file_url")
+    if not file_url:
+        file_path = pathlib.Path(spec["file"])
+        file_url = upload_file(access, file_path)
+        file_name = spec.get("file_name", file_path.name)
+    else:
+        # Reuse a file that has already been uploaded. Gumroad's file URLs
+        # are public, so one upload can sit on two products — the app and
+        # its supporter tier, say.
+        file_name = spec.get("file_name", "download")
+        print(f"  reusing the uploaded file: {file_url}")
 
     print("==> attaching the file")
+    # Attaching is a PUT, and a PUT replaces the whole product. So every
+    # field the product needs is sent here, not just the file — otherwise
+    # the price resets to zero and pay-what-you-want comes back on.
     attach_fields = dict(product_fields)
     attach_fields["published"] = "false"
+    attach_fields["customizable_price"] = "false"
     attach_fields["files[][url]"] = file_url
-    attach_fields["files[][name]"] = spec.get("file_name", file_path.name)
-    call("POST", f"/products/{quoted}", access, attach_fields)
+    attach_fields["files[][name]"] = file_name
+    call("PUT", f"/products/{quoted}", access, attach_fields)
 
     # Re-assert, because attaching is a full replacement.
     print("==> re-asserting the fields")
@@ -152,8 +173,8 @@ def main() -> int:
         "description": description,
         "category": spec.get("category", "other"),
     }
-    for tag in spec.get("tags", []):
-        patch_fields["tags[]"] = tag
+    if spec.get("tags"):
+        patch_fields["tags[]"] = list(spec["tags"])
     call("PATCH", f"/products/{quoted}", access, patch_fields)
 
     if spec.get("cover_url"):
