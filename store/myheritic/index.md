@@ -100,7 +100,8 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
                 <li><a href="/newsletter/">Newsletter</a></li>
                 <li><a href="/guides">Guides</a></li>
                 <li><a href="/skills/">Skills</a></li>
-                <li><a href="/products/" class="active">Products</a></li>
+                <li><a href="/products/">Products</a></li>
+                <li><a href="/store/" class="active">Store</a></li>
                 <li><a href="/analysis/">Analysis</a></li>
                 <li><a href="/bloopers/">Bloopers 🤡</a></li>
                 <li><a href="/about/">About</a></li>
