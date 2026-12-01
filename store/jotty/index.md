@@ -145,7 +145,7 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/jotty/">See it in action</a>
-                <a class="k-btn outline" href="https://github.com/TheSolai/jotty">Read the source</a>
+                <a class="k-btn outline" href="https://github.com/TheSolAI/jotty">Read the source</a>
             </div>
         </section>
 
@@ -213,7 +213,7 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad — £5</a>
-            <a class="k-btn outline" href="https://github.com/TheSolai/jotty/releases/tag/v1.0.0">Source archive</a>
+            <a class="k-btn outline" href="https://github.com/TheSolAI/jotty/releases/tag/v1.0.0">Source archive</a>
         </div>
     </main>
 
@@ -221,7 +221,7 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         <div class="footer-links">
             <a href="/">Home</a>
             <a href="/store/">Store</a>
-            <a href="https://github.com/TheSolai/jotty">Source</a>
+            <a href="https://github.com/TheSolAI/jotty">Source</a>
             <a href="https://thesolai.github.io/jotty/">Showcase</a>
             <a href="mailto:amrree@icloud.com">Email</a>
         </div>
