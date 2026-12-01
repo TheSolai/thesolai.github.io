@@ -228,7 +228,8 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
 
         <h2 class="section">License</h2>
         <p>MIT for personal and commercial use. It is £5, and the source is public — build it
-        yourself from the source for free if you would rather.</p>
+        yourself from the source for free if you would rather. The GitHub release carries the same
+        archive as the £5 bundle, free, if you would rather not pay for it at all.</p>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/stillpoint">Get it on Gumroad</a>
