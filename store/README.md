@@ -12,7 +12,7 @@ The catalog page (`store/index.html`) is human-maintained. Edit the header, the 
 
 ## Changing a price
 
-A price lives in four places, and all of them have to move together:
+A price lives in **six** places, and all of them have to move together:
 
 1. `_data/store.json` — the catalogue. `scripts/check-links.py` reads the
    expected price from here and compares it with the Gumroad listing, so a
@@ -21,12 +21,40 @@ A price lives in four places, and all of them have to move together:
    and the price in the copy.
 3. The showcase site in the product's own repository.
 4. The Gumroad listing's price, and the price its description states.
+5. **The product repository's `README.md`** — the "Get it" section states the
+   price. This is the surface that gets forgotten: TerminalDeck, HERMETIC and
+   MyHeritic all said £5 while selling at £9, and Jotty said £5 while selling
+   at £15, because the READMEs were never touched when the ladder changed.
+   Grep the product repo for `£` before you call a price change done.
+6. **The cover image** — see below.
 
 The cover image carries the price too, and it is not text: the price lives
 in a badge baked into the PNG. Each product has its own
 `scripts/make-cover.py` that draws it, so change the price string in that
 script and regenerate the image rather than editing the picture. Jotty's
 takes it from the `JOTTY_PRICE` environment variable.
+
+## The GitHub release carries source only
+
+Every product we sell is also on GitHub, and the repository is public. The
+**source** is public on purpose — MIT and AGPL both require it, and for the
+source-available products the licence is the point. The **built binary** is
+the product, so it must not be publicly downloadable:
+
+- The release asset for a sold product is a `-source.tar.gz`, built with
+  `git archive --format=tar.gz --prefix="<Name>-<version>/" -o <out>.tar.gz HEAD`.
+- A release must never carry the `.dmg`, `.zip` or binary tarball that Gumroad
+  sells.
+- OurNook's `.github/workflows/release.yml` used to attach all three binaries
+  to every `v*` tag. It now attaches a source archive and keeps the builds as
+  workflow artifacts — download the artifact from the Actions run and upload
+  it to Gumroad, never to the release.
+- To remove an asset: `DELETE /repos/<owner>/<repo>/releases/assets/<asset_id>`.
+  The CDN can serve a stale copy for a minute or two afterwards; re-check with
+  a cache-busting query string before you believe the 200.
+
+Each product's README carries the Gumroad link and the store page link, and
+the repository's About sidebar points at its Gumroad listing.
 
 ## Gumroad covers append, they do not replace
 
