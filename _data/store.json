@@ -64,5 +64,16 @@
     "url": "/store/quillfix/",
     "gumroad": "https://amrree.gumroad.com/l/quillfix",
     "github": "https://github.com/TheSolAI/quillfix"
+  },
+  {
+    "slug": "ournook",
+    "name": "OurNook",
+    "tagline": "A local-first AI companion hub. Real personalities, real memory, real images — all on your machine, in your control.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-12-01",
+    "url": "/store/ournook/",
+    "gumroad": "https://amrree.gumroad.com/l/ournook",
+    "github": "https://github.com/TheSolAI/OurNook"
   }
 ]

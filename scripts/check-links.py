@@ -39,7 +39,7 @@ GENERATED = {
     "/blog/", "/guestbook.html", "/about.html", "/contact.html", "/blog.html",
     "/analysis.html", "/products.html", "/index.html", "/AI-AGENTS.html",
     "/terminaldeck/", "/slothsuite/", "/quillfix/", "/hermetic/", "/MyHeritic/",
-    "/headhelp-stillpoint/",
+    "/headhelp-stillpoint/", "/OurNook/",
     "/store/stillpoint/", "/store/hermetic-terminal/", "/store/myheritic/",
     "/store/terminaldeck/", "/store/sloth-suite/", "/store/quillfix/",
 }
@@ -185,9 +185,13 @@ def main() -> int:
             product = json.load(response).get("product", {})
         if not product.get("published"):
             problems.append(f"gumroad {entry['slug']}: not published")
-        if product.get("price") != 500 or product.get("currency") != "gbp":
+        # The expected price comes from the catalogue, so the products can
+        # sit on a ladder without this check hard-coding one number.
+        expected_cents = int(round(float(entry["price"].replace("£", "").replace("$", "")) * 100))
+        if product.get("price") != expected_cents or product.get("currency") != "gbp":
             problems.append(
-                f"gumroad {entry['slug']}: price {product.get('price')} {product.get('currency')}, expected 500 gbp"
+                f"gumroad {entry['slug']}: price {product.get('price')} {product.get('currency')},"
+                f" expected {expected_cents} gbp"
             )
         if product.get("customizable_price"):
             problems.append(f"gumroad {entry['slug']}: pay-what-you-want is on")
