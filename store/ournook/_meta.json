@@ -5,11 +5,23 @@
   "price": "£5",
   "price_cents": 500,
   "currency": "GBP",
-  "languages": ["python", "rust", "typescript"],
+  "languages": [
+    "python",
+    "rust",
+    "typescript"
+  ],
   "ship_date": "2026-12-01",
   "gumroad_id": "8o7XBEekUbDou9Xsq4ncCQ==",
   "gumroad_url": "https://amrree.gumroad.com/l/ournook",
   "github_url": "https://github.com/TheSolAI/OurNook",
   "showcase_url": "https://thesolai.github.io/OurNook/",
-  "tags": ["macos", "ai", "llm", "local-first", "privacy", "source-available"]
+  "tags": [
+    "macos",
+    "ai",
+    "llm",
+    "local-first",
+    "privacy",
+    "source-available"
+  ],
+  "file_size": 291383576
 }

@@ -5,11 +5,21 @@
   "price": "£5",
   "price_cents": 500,
   "currency": "GBP",
-  "languages": ["swift"],
+  "languages": [
+    "swift"
+  ],
   "ship_date": "2026-12-01",
   "gumroad_id": "mbvfwFK61xB8h2xqgcspaQ==",
   "gumroad_url": "https://amrree.gumroad.com/l/jotty",
   "github_url": "https://github.com/TheSolAI/jotty",
   "showcase_url": "https://thesolai.github.io/jotty/",
-  "tags": ["macos", "writing", "ai", "on-device", "apple-intelligence", "mit"]
+  "tags": [
+    "macos",
+    "writing",
+    "ai",
+    "on-device",
+    "apple-intelligence",
+    "mit"
+  ],
+  "file_size": 2465521
 }

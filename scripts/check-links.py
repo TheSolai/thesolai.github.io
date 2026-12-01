@@ -96,6 +96,27 @@ def local_target(url: str) -> str | None:
     return path or "/"
 
 
+def assembled_size(url: str | None) -> int | None:
+    """The size of a file on Gumroad, in bytes.
+
+    The raw S3 url is private, so this asks the product's signed url for a
+    single byte: the Content-Range header carries the total size of the
+    assembled object.
+    """
+    if not url:
+        return None
+    request = urllib.request.Request(url, headers={"Range": "bytes=0-0"})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            content_range = response.headers.get("Content-Range", "")
+    except Exception:  # noqa: BLE001
+        return None
+    if "/" not in content_range:
+        return None
+    total = content_range.rsplit("/", 1)[1].strip()
+    return int(total) if total.isdigit() else None
+
+
 def main() -> int:
     problems: list[str] = []
     checked_local = 0
@@ -201,6 +222,29 @@ def main() -> int:
             problems.append(f"gumroad {entry['slug']}: no file attached")
         if not (product.get("description") or "").strip():
             problems.append(f"gumroad {entry['slug']}: no description")
+
+        # The size of the delivered file, against the size recorded in
+        # _meta.json. Gumroad assembles multi-part uploads from whatever
+        # parts it was given, and a mis-encoded completion call once left a
+        # 291 MB disk image as its final 78 MB part — a download that
+        # looked fine until you tried to mount it. The bytes are checked
+        # here, not just the fact that a file is attached.
+        meta_path = ROOT / "store" / entry["slug"] / "_meta.json"
+        expected_size = None
+        if meta_path.exists():
+            try:
+                expected_size = json.loads(meta_path.read_text(encoding="utf-8")).get("file_size")
+            except json.JSONDecodeError:
+                problems.append(f"store {entry['slug']}/_meta.json is not valid JSON")
+        if expected_size:
+            delivered = assembled_size((product.get("files") or [{}])[0].get("url"))
+            if delivered is None:
+                problems.append(f"gumroad {entry['slug']}: could not read the attached file")
+            elif delivered != expected_size:
+                problems.append(
+                    f"gumroad {entry['slug']}: the file is {delivered:,} bytes,"
+                    f" expected {expected_size:,}"
+                )
 
     print(f"checked {checked_local} internal links and {checked_remote} links to our own domain")
     print(f"checked {len(catalogue)} store entries against Gumroad")

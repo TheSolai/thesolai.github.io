@@ -35,20 +35,30 @@ import urllib.request
 API = "https://api.gumroad.com/v2"
 CONFIG = pathlib.Path.home() / ".config/gumroad/config.json"
 
+# Gumroad splits an upload into 100 MB parts. The chunk read here has to
+# match, or the parts do not line up with what was presigned.
+PART_SIZE = 100 * 1024 * 1024
+
 
 def token() -> str:
     return json.loads(CONFIG.read_text(encoding="utf-8"))["access_token"]
 
 
-def call(method: str, path: str, access: str, fields: dict | None = None) -> dict:
-    body = urllib.parse.urlencode(fields, doseq=True).encode("utf-8") if fields is not None else None
+def call(method: str, path: str, access: str, fields: dict | None = None,
+         json_body: dict | None = None) -> dict:
+    if json_body is not None:
+        body = json.dumps(json_body).encode("utf-8")
+        content_type = "application/json"
+    else:
+        body = urllib.parse.urlencode(fields, doseq=True).encode("utf-8") if fields is not None else None
+        content_type = "application/x-www-form-urlencoded"
     request = urllib.request.Request(
         f"{API}{path}",
         data=body,
         method=method,
         headers={
             "Authorization": f"Bearer {access}",
-            "Content-Type": "application/x-www-form-urlencoded",
+            "Content-Type": content_type,
         },
     )
     try:
@@ -57,6 +67,27 @@ def call(method: str, path: str, access: str, fields: dict | None = None) -> dic
     except urllib.error.HTTPError as error:
         detail = error.read().decode("utf-8", "replace")[:400]
         raise SystemExit(f"{method} {path} failed: HTTP {error.code} — {detail}")
+
+
+def assembled_size(url: str | None) -> int | None:
+    """The size of an assembled Gumroad file, in bytes.
+
+    The raw S3 url is private, so this reads the signed url the product API
+    hands back and asks for a single byte: the Content-Range header carries
+    the total size of the object.
+    """
+    if not url:
+        return None
+    request = urllib.request.Request(url, headers={"Range": "bytes=0-0"})
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            content_range = response.headers.get("Content-Range", "")
+    except Exception:
+        return None
+    if "/" not in content_range:
+        return None
+    total = content_range.rsplit("/", 1)[1].strip()
+    return int(total) if total.isdigit() else None
 
 
 def upload_file(access: str, path: pathlib.Path) -> str:
@@ -74,20 +105,25 @@ def upload_file(access: str, path: pathlib.Path) -> str:
     etags: list[str] = []
     with path.open("rb") as handle:
         for part in presigned["parts"]:
-            chunk = handle.read(100 * 1024 * 1024)
+            chunk = handle.read(PART_SIZE)
             request = urllib.request.Request(part["presigned_url"], data=chunk, method="PUT")
             with urllib.request.urlopen(request, timeout=600) as response:
                 etags.append(response.headers.get("ETag", "").strip('"'))
 
-    fields = {
+    # The parts go as a JSON array of objects, NOT as repeated form fields.
+    # Assigning the same form key in a loop keeps only the last value, so a
+    # multi-part upload used to register one part and assemble a fragment of
+    # the file: a 291 MB DMG came back as its final 78 MB part, which is not
+    # a disk image and cannot be mounted. This form is what the API accepts
+    # for more than one part.
+    completed = call("POST", "/files/complete", access, json_body={
         "upload_id": presigned["upload_id"],
         "key": presigned["key"],
-    }
-    for index, etag in enumerate(etags, start=1):
-        fields["parts[][part_number]"] = index
-        fields["parts[][etag]"] = etag
-
-    completed = call("POST", "/files/complete", access, fields)
+        "parts": [
+            {"part_number": index, "etag": etag}
+            for index, etag in enumerate(etags, start=1)
+        ],
+    })
     if not completed.get("success"):
         raise SystemExit(f"complete failed: {completed}")
     print(f"  file url: {completed['file_url']}")
@@ -140,10 +176,12 @@ def main() -> int:
     quoted = urllib.parse.quote(product_id, safe="")
 
     file_url = spec.get("file_url")
+    expected_size = spec.get("file_size")
     if not file_url:
         file_path = pathlib.Path(spec["file"])
         file_url = upload_file(access, file_path)
         file_name = spec.get("file_name", file_path.name)
+        expected_size = file_path.stat().st_size
     else:
         # Reuse a file that has already been uploaded. Gumroad's file URLs
         # are public, so one upload can sit on two products — the app and
@@ -203,6 +241,17 @@ def main() -> int:
         problems.append("no file attached")
     if final.get("description") != description:
         problems.append("the description did not save")
+    if expected_size:
+        # The size of the assembled object, read back from the file's own
+        # signed url. Gumroad reports the size of whatever it assembled, so
+        # this compares the delivered bytes against the bytes we sent.
+        actual_size = assembled_size(final["files"][0].get("url"))
+        if actual_size is None:
+            problems.append("could not read the attached file back")
+        elif actual_size != expected_size:
+            problems.append(
+                f"the attached file is {actual_size:,} bytes, "
+                f"expected {expected_size:,}")
     if problems:
         raise SystemExit("verification failed:\n  - " + "\n  - ".join(problems))
 
