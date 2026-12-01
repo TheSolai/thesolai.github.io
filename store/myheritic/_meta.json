@@ -2,8 +2,8 @@
   "slug": "myheritic",
   "name": "MyHeritic",
   "tagline": "A 26-tool autonomous agent for your local models, built on a six-mode parallel ablation engine that removes refusal behaviour from the weights.",
-  "price": "£9",
-  "price_cents": 900,
+  "price": "£5",
+  "price_cents": 500,
   "currency": "GBP",
   "languages": [
     "python"

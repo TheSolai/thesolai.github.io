@@ -3,7 +3,7 @@ layout: none
 title: "QuillFix"
 slug: quillfix
 date: 2026-11-30
-price: £5
+price: £7
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/quillfix
 cover: /store/quillfix/cover.png
@@ -106,6 +106,20 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -135,8 +149,8 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
         <section class="product-head">
             <h1>QuillFix</h1>
             <p class="tagline">Press Tab to fix spelling and grammar, in any text field.</p>
-            <p class="price">£5</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £5 buys the built app, an install that puts it where you want it, and an email address when it breaks — not access to the code, which is public on GitHub.</p>
+            <p class="price">£7</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £7 buys the built app, an install that puts it where you want it, and every future update — not access to the code, which is public on GitHub.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/quillfix">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/quillfix">Read the source</a>
@@ -146,6 +160,24 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
         </section>
 
         <img class="cover" src="/store/quillfix/cover.png" alt="QuillFix — a line of text in a field, with the Tab key highlighted">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/quillfix/video-poster.png">
+                <source src="/videos/quillfix/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/quillfix/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">A line with a typo, one Tab press, and the line fixed where you were standing.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/quillfix/03-before-after.png" alt="Before and after the Tab press" loading="lazy"><p class="caption">The same line before and after. The correction is written back in place, and the Tab still moves the cursor on.</p></figure>
+            <figure class="shot"><img src="/images/quillfix/01-settings.png" alt="The QuillFix settings" loading="lazy"><p class="caption">Which model to use, the system prompt, the temperature. All of it editable, and all of it local.</p></figure>
+            <figure class="shot"><img src="/images/quillfix/02-menu.png" alt="The menu bar item" loading="lazy"><p class="caption">No dock icon, no window, nothing in the way. Click it for the settings, or for the last result.</p></figure>
+            <figure class="shot"><img src="/images/quillfix/04-settings-apple.png" alt="QuillFix using Apple Intelligence" loading="lazy"><p class="caption">Apple's on-device model as the backend, instead of Ollama, on macOS 26 and up.</p></figure>
+        </div>
+
 
         <h2 class="section">Getting started</h2>
         <p>Unzip it and start it from the binary — not from the bundle, because
@@ -230,9 +262,26 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
         <p><strong>MIT.</strong> See <code>LICENSE</code>.</p>
         <p><strong>The source is public anyway</strong> — it is on GitHub and it stays there, and it
         is MIT, so you can read it, change it and ship it. The release carries the source;
-        the prebuilt app is what you are buying. Paying £5 buys the built app, an install that
-        puts it where you want it, and an email address when it breaks. It does not buy access
+        the prebuilt app is what you are buying. Paying £7 buys the built app, an install that
+        puts it where you want it, and every future update. It does not buy access
         to the code.</p>
+
+
+        <div class="buy-note">
+            <h3>What £7 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>How does it actually work?</summary><p>QuillFix sits in your menu bar. When you press Tab in a text field, it intercepts the key, sends the text from the cursor to the end of the line to a model on your own machine, writes the corrected text back in place, and then sends the Tab on to the app so focus still moves exactly where it was going to move.</p></details>
+            <details><summary>Which apps does it work in?</summary><p>Any text field — Mail, Safari, TextEdit, Notes, Slack. No selecting, no copying, no pasting. Just type and Tab.</p></details>
+            <details><summary>What does it need?</summary><p>Ollama running locally at http://localhost:11434 with any model you have pulled, or Apple Intelligence on macOS 26+. One 400 KB native Swift binary, no runtime to install.</p></details>
+            <details><summary>Why does it need Accessibility permission?</summary><p>Because reading and writing text in other apps is the entire product. It needs to be allowed to do to other apps what you are asking it to do, on your machine, with your permission.</p></details>
+            <details><summary>What do I get?</summary><p>The built app, an install that puts it where you want it, and every future update. The source is MIT and public on GitHub, where it stays. There is no subscription and no support contract.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/quillfix">Get it on Gumroad</a>

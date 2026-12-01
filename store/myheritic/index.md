@@ -3,7 +3,7 @@ layout: none
 title: "MyHeritic"
 slug: myheritic
 date: 2026-11-30
-price: £9
+price: £5
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/myheritic
 cover: /store/myheritic/cover.png
@@ -107,6 +107,20 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -136,7 +150,7 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
         <section class="product-head">
             <h1>MyHeritic</h1>
             <p class="tagline">A 26-tool autonomous agent for your local models.</p>
-            <p class="price">£9</p>
+            <p class="price">£5</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/myheritic">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/MyHeritic">Read the source</a>
@@ -145,6 +159,24 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
         </section>
 
         <img class="cover" src="/store/myheritic/cover.png" alt="MyHeritic — the workbench, with the model list, the agent to-do list and the settings">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/myheritic/ss-01-workspace.png">
+                <source src="/videos/myheritic/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/myheritic/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">The unlocker running six ablation strategies at once, and the agent that takes over afterwards.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/myheritic/ss-01-workspace.png" alt="The MyHeritic workspace" loading="lazy"><p class="caption">The agent's home: your workspace, the tools it can reach, and the run log as it happens.</p></figure>
+            <figure class="shot"><img src="/images/myheritic/ss-02-agent-todo.png" alt="The agent's live checklist" loading="lazy"><p class="caption">Steps are marked done only after the check passes. A step that did not verify is not done.</p></figure>
+            <figure class="shot"><img src="/images/myheritic/ss-03-interactive-docs.png" alt="The interactive documentation" loading="lazy"><p class="caption">Nine chapters, each one a working document you can follow while the agent runs.</p></figure>
+            <figure class="shot"><img src="/images/myheritic/ss-04-settings-plans.png" alt="Settings and run plans" loading="lazy"><p class="caption">Which strategies to run, how hard to push them, and what the agent is allowed to touch.</p></figure>
+        </div>
+
 
         <h2 class="section">Two things in one terminal</h2>
         <p class="lead">MyHeritic pairs a six-mode parallel ablation engine with a full-permission,
@@ -246,8 +278,25 @@ description: "MyHeritic is a 26-tool autonomous agent for your local models, bui
         convergence pipeline and the interface around it. The GGUF converters are from
         <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> and are MIT licensed.</p>
         <p><strong>The source is public either way</strong> — it is on GitHub and it stays there.
-        Paying £9 buys the archive, the install, and an email address when it breaks. It does not
+        Paying £5 buys the archive, the install, and every future update. It does not
         buy access to the code.</p>
+
+
+        <div class="buy-note">
+            <h3>What £5 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>What are the 26 tools?</summary><p>Read, write, edit and delete in your workspace; run shell and Python; search and fetch the web, downloading with SHA-256 verification; drive 15 native macOS operations; and keep a live checklist. Read-before-mutate is enforced, not suggested.</p></details>
+            <details><summary>How does the six-mode unlocker work?</summary><p>Six strategies run concurrently across your cores and the results are synthesised into one adapter: Heretic's own ARA plus Optuna, contrastive control vectors, a rank-1 LoRA, KV-anchor priming, trapdoor with Stage-2, and binary GGUF surgery with Ollama registration. Every run is verified with Heretic's own probe.</p></details>
+            <details><summary>Do I need a big GPU?</summary><p>You need a Mac on Apple Silicon, or Linux/WSL, and Python 3.10+. Ollama, llama.cpp and vllm-mlx are detected automatically. No models are pulled for you.</p></details>
+            <details><summary>Is it AGPL?</summary><p>Yes — AGPL-3.0-or-later, a fork of p-e-w/heretic, run unmodified. The source is public on GitHub and it stays there.</p></details>
+            <details><summary>What do I get?</summary><p>The source, a one-command installer, the nine-chapter guide, and llama.cpp's GGUF converters vendored in. The environment is not in the download — it is 1.6 GB of PyTorch, so install.sh builds it. Every future update is included. There is no subscription and no support contract.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/myheritic">Get it on Gumroad</a>

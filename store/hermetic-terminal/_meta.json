@@ -2,8 +2,8 @@
   "slug": "hermetic-terminal",
   "name": "HERMETIC",
   "tagline": "A terminal where every model you load is hereticed first — refusal behaviour removed from the weights, not the prompt, for any local runtime.",
-  "price": "£9",
-  "price_cents": 900,
+  "price": "£5",
+  "price_cents": 500,
   "currency": "GBP",
   "languages": [
     "rust",

@@ -3,7 +3,7 @@ layout: none
 title: "HERMETIC"
 slug: hermetic-terminal
 date: 2026-11-30
-price: £9
+price: £5
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/hermetic-terminal
 cover: /store/hermetic-terminal/cover.png
@@ -107,6 +107,20 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -136,7 +150,7 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
         <section class="product-head">
             <h1>HERMETIC</h1>
             <p class="tagline">A terminal where every model you load is hereticed first.</p>
-            <p class="price">£9</p>
+            <p class="price">£5</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/hermetic-terminal">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/hermetic">Read the source</a>
@@ -145,6 +159,22 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
         </section>
 
         <img class="cover" src="/store/hermetic-terminal/cover.png" alt="HERMETIC — a model loaded with its Heretic adapter bound, next to the model panel">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/hermetic/video-poster.png">
+                <source src="/videos/hermetic/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/hermetic/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">Type a model name, and HERMETIC finds the weights, ablates the refusal direction and hands you a live one.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/hermetic-terminal/panel.png" alt="The HERMETIC model panel" loading="lazy"><p class="caption">Every runtime it knows about, and the serving mode it is actually in — hereticed, prompt policy, or as it is.</p></figure>
+            <figure class="shot"><img src="/images/hermetic-terminal/loaded.png" alt="A model loaded and live" loading="lazy"><p class="caption">A running model with the adapter bound. The label tells you which of the two you are talking to.</p></figure>
+        </div>
+
 
         <h2 class="section">What it does</h2>
         <p class="lead">HERMETIC removes a model's refusal behaviour by modifying its weights — no
@@ -272,8 +302,24 @@ description: "HERMETIC is a terminal where every model you load is hereticed fir
         <p>AGPL-3.0-or-later, because the engine is. The bridge carries the same licence, and
         upstream Heretic is vendored under <code>engine/heretic/</code> and run unmodified.</p>
         <p><strong>The source is public either way</strong> — it is on GitHub and it stays there.
-        Paying £9 buys the prebuilt binaries, an install that puts them where you want them, and an
-        email address when it breaks. It does not buy access to the code.</p>
+        Paying £5 buys the prebuilt binaries, an install that puts them where you want them, and every future update. It does not buy access to the code.</p>
+
+
+        <div class="buy-note">
+            <h3>What £5 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>What does “hereticed” actually mean?</summary><p>Heretic removes a model's refusal behaviour by modifying its weights — not by rewriting the prompt. On Heretic's own evaluation set, refusals go from 48 to 4.</p></details>
+            <details><summary>Do I need Rust?</summary><p>No. The download carries the source and two prebuilt binaries, and install.sh uses them as they are. It still builds the engine's virtualenv, because the engine is 1.6 GB of PyTorch and does not fit in a download.</p></details>
+            <details><summary>Which runtimes work?</summary><p>Ollama, GGUF on disk, MLX, llama.cpp, and anything speaking the OpenAI API. The serving mode is always shown next to the model, because it never fakes it.</p></details>
+            <details><summary>Is it AGPL?</summary><p>Yes — AGPL-3.0-or-later, a fork of p-e-w/heretic, run unmodified. The source is public on GitHub and it stays there.</p></details>
+            <details><summary>What do I get?</summary><p>The source, two prebuilt binaries and install.sh, which puts HERMETIC.app in ~/Applications. Every future update is included. There is no subscription and no support contract.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/hermetic-terminal">Get it on Gumroad</a>

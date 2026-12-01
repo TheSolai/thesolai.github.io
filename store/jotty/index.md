@@ -3,7 +3,7 @@ layout: none
 title: "Jotty"
 slug: jotty
 date: 2026-12-01
-price: £15
+price: £19
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/jotty
 cover: /store/jotty/cover.png
@@ -111,6 +111,20 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -140,8 +154,8 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         <section class="product-head">
             <h1>Jotty</h1>
             <p class="tagline">The writing app where the AI is on your side of the screen — and your manuscript never leaves the machine.</p>
-            <p class="price">£15</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. The source is MIT and stays public — £15 buys the built app and an email address when it breaks.</p>
+            <p class="price">£19</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. The source is MIT and stays public — £19 buys the built app and every future update.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/jotty/">See it in action</a>
@@ -150,6 +164,23 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         </section>
 
         <img class="cover" src="/store/jotty/cover.png" alt="The Jotty app open on a chapter titled One — The Keeper's Round, with the title, word count and reading time above the text">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/jotty/01-editor.png">
+                <source src="/videos/jotty/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/jotty/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">Writing, then asking the co-author what it thinks — on the same chapter, on your own machine.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/jotty/01-editor.png" alt="The Jotty editor" loading="lazy"><p class="caption">A native editor, not a web page. Dyslexia-friendly fonts, live word count and reading time, autosave into Documents.</p></figure>
+            <figure class="shot"><img src="/images/jotty/02-review.png" alt="Review mode" loading="lazy"><p class="caption">The whole chapter read back as grammar, punctuation and style notes — each with the original line, the suggestion and the reasoning.</p></figure>
+            <figure class="shot"><img src="/images/jotty/03-ask-jotty.png" alt="Ask Jotty" loading="lazy"><p class="caption">It reads the chapter you are working on, for style, tone and point of view, and comes back with passages you can drop straight in.</p></figure>
+        </div>
+
 
         <h2 class="section">What it is</h2>
         <p class="lead">A native macOS writing app with a co-author that has already read your book.</p>
@@ -209,10 +240,27 @@ description: "Jotty is a native macOS writing app where the AI runs on your own 
         </div>
 
         <h2 class="section">Licence</h2>
-        <p><strong>MIT, and the source is public anyway.</strong> It is on GitHub and it stays there, so you can read it, change it and ship it yourself. <strong>What £15 buys</strong> — the built app, a download that installs itself, automatic updates you are told about, a receipt, and an email address when it breaks. It does not buy access to the code.</p>
+        <p><strong>MIT, and the source is public anyway.</strong> It is on GitHub and it stays there, so you can read it, change it and ship it yourself. <strong>What £19 buys</strong> — the built app, a download that installs itself, automatic updates you are told about, a receipt, and every future update. It does not buy access to the code.</p>
+
+
+        <div class="buy-note">
+            <h3>What £19 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>What does the co-author actually do?</summary><p>Ask Jotty chats with your book. It reads the chapter you are working on and comes back with up to five passages you can drop straight in, each with a note on why it wrote it that way. It can also call tools — addText writes straight into your chapter, fetchURL pulls in a page you linked.</p></details>
+            <details><summary>Do I have to download a model or paste an API key?</summary><p>No. Jotty runs on Apple's own Foundation Models, on your hardware. No model to download, no API key, no account, no server. Pull the plug on the internet and it keeps working.</p></details>
+            <details><summary>What can it export?</summary><p>PDF, DOCX, EPUB, TXT and Markdown. Your books, your chapters, your words — and nothing is uploaded, because there is nowhere to upload it to.</p></details>
+            <details><summary>What do I need?</summary><p>macOS 26 (Tahoe) or later, on Apple Silicon, with Apple Intelligence enabled. About 3 MB on disk. Native Swift — no runtime to install.</p></details>
+            <details><summary>What do I get?</summary><p>The built app, a download that installs itself, a receipt, and every future update. The source is MIT and public on GitHub, where it stays — you can read it, change it and ship it yourself. There is no subscription and no support contract.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
-            <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad — £15</a>
+            <a class="k-btn" href="https://amrree.gumroad.com/l/jotty">Get it on Gumroad — £19</a>
             <a class="k-btn outline" href="https://github.com/TheSolAI/jotty/releases/tag/v1.0.0">Source archive</a>
         </div>
     </main>

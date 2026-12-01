@@ -99,6 +99,20 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -137,6 +151,26 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
         </section>
 
         <img class="cover" src="/store/stillpoint/cover.png" alt="Stillpoint on macOS — the Today dashboard">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/stillpoint/01-today-dashboard.png">
+                <source src="/videos/stillpoint/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/stillpoint/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">Two minutes inside the app — the courses, the journal and the library. This is the real thing, on a real Mac, with invented journal entries.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/stillpoint/01-today-dashboard.png" alt="The Today dashboard in Stillpoint" loading="lazy"><p class="caption">One screen for the day: what is next, what is due, and what you have already logged.</p></figure>
+            <figure class="shot"><img src="/images/stillpoint/02-courses-catalog.png" alt="The course catalogue" loading="lazy"><p class="caption">Ten evidence-based courses, each one broken into guided sessions you work through at your own pace.</p></figure>
+            <figure class="shot"><img src="/images/stillpoint/03-book-reader.png" alt="The reader with a book open" loading="lazy"><p class="caption">Your own books, extracted and chunked locally so the companion can answer from them.</p></figure>
+            <figure class="shot"><img src="/images/stillpoint/05-encrypted-journal.png" alt="The encrypted journal" loading="lazy"><p class="caption">A journal encrypted with a passphrase you choose. Not a passphrase you set and forget — the key never leaves this Mac.</p></figure>
+            <figure class="shot"><img src="/images/stillpoint/06-writing-studio.png" alt="The writing studio" loading="lazy"><p class="caption">A plain editor for the sessions you want to write rather than talk through.</p></figure>
+            <figure class="shot"><img src="/images/stillpoint/12-free-library.png" alt="The Free Library catalogue" loading="lazy"><p class="caption">Four CC0 classics install with one click and are yours to keep. Five WHO guides and eight more classics download in-app.</p></figure>
+        </div>
+
 
         <h2 class="section">What it does</h2>
         <p class="lead">Stillpoint is a native macOS app for the work between therapy appointments — the
@@ -249,8 +283,25 @@ description: "Stillpoint is a native macOS app for the work between therapy appo
 
         <h2 class="section">License</h2>
         <p>MIT for personal and commercial use. It is £5, and the source is public — build it
-        yourself from the source for free if you would rather. The GitHub release carries the same
-        archive as the £5 bundle, free, if you would rather not pay for it at all.</p>
+        yourself from the source for free if you would rather, it takes about a minute. The
+        GitHub release carries the source; the built app is what you are buying.</p>
+
+
+        <div class="buy-note">
+            <h3>What £5 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>Is it free?</summary><p>The source is MIT and public on GitHub, so you can read every line of it and build it yourself. The £5 buys the built app, the courses, the encrypted journal, the free library and every future update — one payment, no subscription.</p></details>
+            <details><summary>Do I need an account?</summary><p>No. There is no account, no sign-up, no sync and no telemetry. Nothing is uploaded. Your journal is a file on your own disk, encrypted with a passphrase you choose.</p></details>
+            <details><summary>Is this medical advice?</summary><p>No. Stillpoint is a self-reflection and psychoeducation tool. It is not a medical device, it does not diagnose, and it does not replace care from a qualified clinician.</p></details>
+            <details><summary>What do I need to run it?</summary><p>macOS 26 or later on Apple Silicon, with Apple Intelligence enabled for the on-device companion. If your Mac cannot run it, the source will still build — check the guide.</p></details>
+            <details><summary>What is in the download?</summary><p>Stillpoint.app, four CC0 books bundled inside it, the five WHO guides and eight further classics available to download, the complete user guide, and the MIT-licensed source.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/stillpoint">Get it on Gumroad</a>

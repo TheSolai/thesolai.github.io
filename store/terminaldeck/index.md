@@ -107,6 +107,20 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -137,7 +151,7 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
             <h1>TerminalDeck</h1>
             <p class="tagline">Every CLI on your machine, in one dashboard, with a real terminal built in.</p>
             <p class="price">£9</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £9 buys the built app, an install that puts it where you want it, and an email address when it breaks — not access to the code, which is public on GitHub.</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">MIT licensed. £9 buys the built app, an install that puts it where you want it, and every future update — not access to the code, which is public on GitHub.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://github.com/TheSolAI/terminaldeck">Read the source</a>
@@ -147,6 +161,25 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         </section>
 
         <img class="cover" src="/store/terminaldeck/cover.png" alt="TerminalDeck — the tool list on the left with a live terminal running on the right">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/terminaldeck/01-main.png">
+                <source src="/videos/terminaldeck/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/terminaldeck/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">Finding a tool, running it, and watching the output come back — all inside one window.</p>
+
+        <h2 class="section">The screens</h2>
+        <div class="shot-grid">
+            <figure class="shot"><img src="/images/terminaldeck/01-main.png" alt="The TerminalDeck main window" loading="lazy"><p class="caption">Every CLI tool on your machine, with the version each one is at, and a terminal that is part of the window.</p></figure>
+            <figure class="shot"><img src="/images/terminaldeck/02-search-ai.png" alt="Filtering the tool list" loading="lazy"><p class="caption">Type to filter across everything installed. The list narrows as you type, so the tool you want is two keystrokes away.</p></figure>
+            <figure class="shot"><img src="/images/terminaldeck/03-discover.png" alt="The Discover registry" loading="lazy"><p class="caption">83 more tools waiting to be installed, one click away — brew install runs live in the terminal.</p></figure>
+            <figure class="shot"><img src="/images/terminaldeck/04-terminal-output.png" alt="Real terminal output" loading="lazy"><p class="caption">ANSI colour, the arrow keys, Ctrl-C to interrupt and Ctrl-D to exit. A genuine pseudo-terminal, not a text box.</p></figure>
+            <figure class="shot"><img src="/images/terminaldeck/05-terminal-running.png" alt="A tool running in the terminal" loading="lazy"><p class="caption">Long-running commands keep running while you carry on with the rest of the window.</p></figure>
+        </div>
+
 
         <h2 class="section">What it does</h2>
         <p class="lead">TerminalDeck finds the command-line tools on your machine, groups them by what
@@ -230,8 +263,25 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         <p><strong>The source is public anyway</strong> — it is on GitHub and it stays there, and it
         is MIT, so you can read it, change it and ship it. The release carries the source;
         the prebuilt app is what you are buying. Paying £9 buys the built app, an install that
-        puts it where you want it, and an email address when it breaks. It does not buy access
+        puts it where you want it, and every future update. It does not buy access
         to the code.</p>
+
+
+        <div class="buy-note">
+            <h3>What £9 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>How many tools are in the registry?</summary><p>157, across 16 categories. TerminalDeck detects the 74 that are on your machine and lists the other 83 in Discover, where one click installs them with brew.</p></details>
+            <details><summary>Do I need Python, Xcode or a virtualenv?</summary><p>No. It is one 36 MB download, 97 MB unpacked, and the bundle is self-contained. Homebrew is optional and only needed for the click-to-install path.</p></details>
+            <details><summary>Is the terminal real?</summary><p>It is a genuine pseudo-terminal with VT100 emulation. Ctrl-C interrupts, Ctrl-D exits, the arrow keys work and ANSI colour renders — because it is not a text box pretending to be a shell.</p></details>
+            <details><summary>Does anything leave the machine?</summary><p>Nothing does. There is no telemetry and no account. It reads what is installed locally and talks to nothing.</p></details>
+            <details><summary>What do I get?</summary><p>The built app, an install that puts it where you want it, and every future update. The source is MIT and public on GitHub, where it stays — you can read it, change it and ship it yourself. There is no subscription and no support contract.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/terminaldeck">Get it on Gumroad</a>

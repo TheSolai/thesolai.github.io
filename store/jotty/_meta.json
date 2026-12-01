@@ -2,8 +2,8 @@
   "slug": "jotty",
   "name": "Jotty",
   "tagline": "A native macOS writing app with an on-device AI co-author. Your manuscript never leaves your Mac.",
-  "price": "£15",
-  "price_cents": 1500,
+  "price": "£19",
+  "price_cents": 1900,
   "currency": "GBP",
   "languages": [
     "swift"

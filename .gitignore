@@ -96,6 +96,11 @@ images/*
 !images/terminaldeck/
 !images/ournook/
 !images/jotty/
+!images/stillpoint/
+!images/hermetic/
+!images/myheritic/
+!images/slothsuite/
+!images/quillfix/
 
 # ── Blog Content ─────────────────────────────
 blog/content/

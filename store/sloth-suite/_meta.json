@@ -2,8 +2,8 @@
   "slug": "sloth-suite",
   "name": "Sloth Suite",
   "tagline": "A single native macOS window that turns papers and books into executive briefing decks, using a local Ollama model or Apple's own on-device model.",
-  "price": "£5",
-  "price_cents": 500,
+  "price": "£7",
+  "price_cents": 700,
   "currency": "GBP",
   "languages": [
     "swift"

@@ -111,6 +111,20 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
             .topbar-links { gap: 1rem; }
             .page { padding: 90px 1.25rem 3rem; }
         }
+
+        /* ── media, gallery, FAQ ── */
+        .video-wrap { border: var(--k-stroke); box-shadow: var(--k-shadow); background: #000; margin: 0 0 1rem; }
+        .video-wrap video { display: block; width: 100%; height: auto; }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 2rem; }
+        .shot-grid .shot { margin: 0; }
+        .shot-grid .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+        .faq details { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 0 22px; margin-bottom: 14px; }
+        .faq summary { font-family: 'Bangers', cursive; font-size: 1.15rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-ink); cursor: pointer; padding: 14px 0; list-style: revert; }
+        .faq details[open] summary { color: var(--k-red); }
+        .faq details p { margin: 0 0 18px; }
+        .buy-note { border: var(--k-stroke); box-shadow: var(--k-shadow); background: var(--k-white); padding: 22px 26px; margin: 2rem 0; }
+        .buy-note h3 { font-family: 'Bangers', cursive; font-size: 1.35rem; letter-spacing: 1px; text-transform: uppercase; color: var(--k-blue); margin-bottom: 0.6rem; }
+        .buy-note p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>
@@ -150,6 +164,16 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
         </section>
 
         <img class="cover" src="/store/ournook/cover.png" alt="A person sitting alone in a rain-lit cafe, with a glowing companion waiting in the window across from them">
+
+        <h2 class="section">Watch it work</h2>
+        <div class="video-wrap">
+            <video controls preload="metadata" playsinline poster="/images/ournook/hero-noon.png">
+                <source src="/videos/ournook/demo.mp4" type="video/mp4">
+                Your browser cannot play this video. <a href="/videos/ournook/demo.mp4">Download the demo instead.</a>
+            </video>
+        </div>
+        <p class="caption">The promo art, set to motion — the same world the app draws in.</p>
+
 
         <h2 class="section">What it is</h2>
         <p class="lead">This isn't a chatbot. It is a relationship with continuity.</p>
@@ -212,7 +236,24 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
 
         <h2 class="section">Licence</h2>
         <p><strong>Source-available, personal use.</strong> The code is on GitHub under the Source-Available Personal Use Licence v1.0 — you can read it, run it, customise your own companions, and move them between your own machines. Commercial use and redistribution are not covered by that licence.</p>
-        <p><strong>What £20 buys</strong> — the built app, automatic delivery and a receipt, every future update, and an email address when it breaks. There is a £30 supporter edition that funds development directly and gets your name in the credits. It is not a support contract; it is a way to fund the work directly.</p>
+        <p><strong>What £20 buys</strong> — the built app, automatic delivery and a receipt, and every future update. There is a £30 supporter edition that funds development directly and gets your name in the credits. It is not a support contract; it is a way to fund the work directly.</p>
+
+
+        <div class="buy-note">
+            <h3>What £20 buys</h3>
+            <p>The built app, a download that installs itself, a receipt, and every future update — one payment, no subscription. "
+The source is public on GitHub, where it stays: read it, change it, ship it yourself. This is not a support contract; it is
+the whole deal.</p>
+        </div>
+
+        <h2 class="section">Questions</h2>
+        <div class="faq">
+            <details><summary>What is it, exactly?</summary><p>A local-first AI companion hub. You build companions — each with a personality drawn from the Enneagram, a backstory you write, and a memory that keeps. They remember the things you tell them and surface them weeks later without being asked for.</p></details>
+            <details><summary>Does anything leave my Mac?</summary><p>No. Conversations live in SQLite on your own disk, the models are local through Ollama, and the portraits and scenes are drawn by a local diffusion model in about three seconds.</p></details>
+            <details><summary>What do I need?</summary><p>macOS 13 Ventura or later — Apple Silicon or Intel. Ollama, installed separately and free. 8 GB of RAM is the floor; 16 GB is better for larger models. About 2 GB on disk for the app and the model cache.</p></details>
+            <details><summary>Is there a Windows build?</summary><p>Not yet — it is being packaged. The source is public, so you can build it yourself today if you would rather not wait.</p></details>
+            <details><summary>What is the supporter edition?</summary><p>The same app, the same download, the same updates, at £30 instead of £20. Your name goes in the credits and the money goes straight back into development. It is not a support contract — it is a way to fund the work.</p></details>
+        </div>
 
         <div class="actions" style="margin-top: 3rem;">
             <a class="k-btn" href="https://amrree.gumroad.com/l/ournook">Get it on Gumroad</a>

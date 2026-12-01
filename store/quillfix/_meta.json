@@ -2,8 +2,8 @@
   "slug": "quillfix",
   "name": "QuillFix",
   "tagline": "A menu bar app that fixes the line you are on when you press Tab, using a model on your own machine.",
-  "price": "£5",
-  "price_cents": 500,
+  "price": "£7",
+  "price_cents": 700,
   "currency": "GBP",
   "languages": [
     "swift"
