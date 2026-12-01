@@ -92,7 +92,7 @@ Qwen*.gguf
 blog-studio-push/
 backup/
 media/
-images/
+images/*
 !images/terminaldeck/
 !images/ournook/
 
