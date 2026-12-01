@@ -1,0 +1,28 @@
+{
+  "slug": "locket",
+  "name": "Locket",
+  "tagline": "The safe place for your AI companion — pin his model, save versions of him, write a restoration protocol. Runs on your own machine, macOS and Windows.",
+  "price": "£25",
+  "price_cents": 2500,
+  "currency": "GBP",
+  "languages": [
+    "python",
+    "rust",
+    "typescript"
+  ],
+  "ship_date": "2026-12-01",
+  "gumroad_id": "cgmkCqsMzwc5jc8zz8tfLA==",
+  "gumroad_url": "https://amrree.gumroad.com/l/locket",
+  "github_url": "https://github.com/TheSolai/Locket",
+  "showcase_url": "https://thesolai.github.io/Locket/",
+  "tags": [
+    "macos",
+    "windows",
+    "ai-companion",
+    "local-first",
+    "privacy",
+    "ollama",
+    "source-available"
+  ],
+  "file_size": 0
+}

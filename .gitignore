@@ -95,6 +95,7 @@ media/
 images/*
 !images/terminaldeck/
 !images/ournook/
+!images/locket/
 !images/jotty/
 !images/stillpoint/
 !images/hermetic-terminal/

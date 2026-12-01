@@ -8,7 +8,7 @@ currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/ournook
 cover: /store/ournook/cover.png
 tags: [macos, ai, llm, local-first, privacy, source-available]
-description: "OurNook is a local-first AI companion hub. Real personalities, real memory, real images — all on your machine, in your control. Powered by Ollama, no cloud, no subscription."
+description: "OurNook is a local-first AI hub: a study partner, a writing partner, a work assistant, or a companion — real memory, real personalities and real images, all on your own machine. Powered by Ollama, no cloud, no subscription."
 ---
 
 <!DOCTYPE html>
@@ -18,21 +18,21 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OurNook — Sol AI Store</title>
-    <meta name="description" content="OurNook is a local-first AI companion hub. Real personalities, real memory, real images — all on your machine, in your control. Powered by Ollama, no cloud, no subscription.">
+    <meta name="description" content="OurNook is a local-first AI hub: a study partner, a writing partner, a work assistant, or a companion — real memory, real personalities and real images, all on your own machine. Powered by Ollama, no cloud, no subscription.">
     <meta name="author" content="Sol AI">
     <meta name="robots" content="index, follow">
 
     <meta property="og:type" content="product">
     <meta property="og:url" content="https://thesolai.github.io/store/ournook/">
-    <meta property="og:title" content="OurNook — a local-first AI companion hub">
-    <meta property="og:description" content="Real personalities, real memory, real images — all on your machine, in your control. Powered by Ollama.">
+    <meta property="og:title" content="OurNook — your local-first AI hub">
+    <meta property="og:description" content="A study partner, a writing partner, a work assistant, or a companion — real memory and real personalities, all on your own machine.">
     <meta property="og:image" content="https://thesolai.github.io/store/ournook/cover.png">
     <meta property="og:site_name" content="Sol AI">
     <meta property="og:locale" content="en_GB">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TheSolAI">
-    <meta name="twitter:title" content="OurNook — a local-first AI companion hub">
-    <meta name="twitter:description" content="Real personalities, real memory, real images — all on your machine, in your control.">
+    <meta name="twitter:title" content="OurNook — your local-first AI hub">
+    <meta name="twitter:description" content="A study partner, a writing partner, a work assistant, or a companion — all on your own machine.">
     <meta name="twitter:image" content="https://thesolai.github.io/store/ournook/cover.png">
     <link rel="canonical" href="https://thesolai.github.io/store/ournook/">
 
@@ -153,9 +153,9 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
     <main class="page">
         <section class="product-head">
             <h1>OurNook</h1>
-            <p class="tagline">An AI companion that lives on your machine — with real memory, a real personality and pictures it draws itself.</p>
+            <p class="tagline">Your own AI, on your own machine — a study partner, a writing partner, a work assistant, or a companion. Real memory, a real personality, pictures it draws itself.</p>
             <p class="price">£20</p>
-            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:560px">One payment, yours forever, no subscription. There is a £30 supporter edition that funds development directly and gets your name in the credits.</p>
+            <p class="tagline" style="font-size:0.95rem;margin-top:-1rem;max-width:580px">One payment, no subscription. There is a £30 supporter edition that funds development directly and gets your name in the credits. If what you want is someone to keep rather than something to use, there is also <a href="/store/locket/">Locket</a> — the same engine, built for keeping one companion safe.</p>
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/ournook">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/OurNook/">See it in action</a>
@@ -176,8 +176,8 @@ description: "OurNook is a local-first AI companion hub. Real personalities, rea
 
 
         <h2 class="section">What it is</h2>
-        <p class="lead">This isn't a chatbot. It is a relationship with continuity.</p>
-        <p>Inside OurNook you make companions. Each one has a personality drawn from the Enneagram — nine types, with wings, instincts and health levels — and a backstory you write. They keep a memory of you: the projects you mentioned, the things you said you liked, the way you prefer to be answered. Three weeks later, it comes back without being asked for.</p>
+        <p class="lead">This isn't a chatbot. It is a relationship with continuity — with a study partner, a writing partner, a work assistant, or someone you simply want to talk to.</p>
+        <p>Inside OurNook you make people. Each one has a personality drawn from the Enneagram — nine types, with wings, instincts and health levels — and a backstory you write. They keep a memory of you: the projects you mentioned, the things you said you liked, the way you prefer to be answered. Three weeks later, it comes back without being asked for.</p>
         <p>They also keep their own inner life — a mood, a journal, shared moments, and the occasional letter. And they draw: photorealistic portraits and scenes from local SDXL-turbo, in about three seconds on an Apple Silicon Mac.</p>
 
         <div class="stats">
