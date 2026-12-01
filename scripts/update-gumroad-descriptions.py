@@ -64,6 +64,12 @@ DESCRIPTIONS = {
 
 <p><strong>£5 buys the built app, an install that puts it where you want it, and an email address when it breaks.</strong> The source is MIT licensed and it is public on GitHub, where it stays: you can read it, change it and ship it yourself. The release carries the source; the prebuilt app is what you are buying. £5 does not buy access to the code.</p>
 
+<p><strong>Getting started:</strong> unzip it and start the binary, not the bundle — <code>open</code> puts the app in a context where the event tap is blocked.<br>
+<code>unzip QuillFix-1.0.0-macos-arm64.zip</code><br>
+<code>xattr -dr com.apple.quarantine "QuillFix.app"</code><br>
+<code>./QuillFix.app/Contents/MacOS/QuillFix</code><br>
+Then grant it Accessibility permission in System Settings, and press Tab in any text field.</p>
+
 <p><strong>See it running:</strong> <a href="https://thesolai.github.io/quillfix/">thesolai.github.io/quillfix</a><br>
 <strong>Source:</strong> <a href="https://github.com/TheSolai/quillfix">github.com/TheSolai/quillfix</a></p>""",
     },

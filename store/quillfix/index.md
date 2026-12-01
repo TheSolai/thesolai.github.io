@@ -125,6 +125,16 @@ description: "QuillFix sits in your menu bar. Press Tab in any text field and it
 
         <img class="cover" src="/store/quillfix/cover.png" alt="QuillFix — a line of text in a field, with the Tab key highlighted">
 
+        <h2 class="section">Getting started</h2>
+        <p>Unzip it and start it from the binary — not from the bundle, because
+        <code>open</code> puts the app in a LaunchServices context where the event tap is blocked.</p>
+        <p><code>unzip QuillFix-1.0.0-macos-arm64.zip</code><br>
+        <code>xattr -dr com.apple.quarantine "QuillFix.app"</code> &nbsp;<em>if macOS flagged the download</em><br>
+        <code>./QuillFix.app/Contents/MacOS/QuillFix</code></p>
+        <p>Then grant it Accessibility permission in System Settings → Privacy &amp; Security →
+        Accessibility, and press Tab in any text field. It has to be allowed to read and write
+        text in other apps — that is what it is for.</p>
+
         <h2 class="section">What it does</h2>
         <p class="lead">QuillFix sits in your menu bar. Whenever you press Tab in a text field — Mail,
         Safari, TextEdit, Notes, Slack, whatever — it intercepts the Tab, reads the text from the
