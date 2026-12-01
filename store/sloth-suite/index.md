@@ -32,6 +32,27 @@ description: "Sloth Suite is a single native macOS window that turns papers and 
     <meta name="twitter:site" content="@TheSolAI">
     <link rel="canonical" href="https://thesolai.github.io/store/sloth-suite/">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "image": {{ page.cover | absolute_url | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "sku": "sloth-suite",
+      "brand": {"@type": "Brand", "name": "Sol AI"},
+      "offers": {
+        "@type": "Offer",
+        "price": {{ page.price | remove: "£" | times: 1 }},
+        "priceCurrency": {{ page.currency | jsonify }},
+        "availability": "https://schema.org/InStock",
+        "url": {{ page.gumroad_url | jsonify }},
+        "priceValidUntil": "2027-12-31"
+      }
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">

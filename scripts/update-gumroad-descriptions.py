@@ -30,7 +30,7 @@ DESCRIPTIONS = {
 
 <p>Most people install a hundred CLIs and then forget half of them exist. TerminalDeck finds the ones you have, shows the version each is at, and runs any of them in a terminal that is part of the window — Ctrl-C interrupts, Ctrl-D exits, the arrow keys work and ANSI colour renders, because it is a genuine pseudo-terminal and not a text box. Tools you do not have can be installed with one click: <code>brew install</code> runs live in the terminal.</p>
 
-<p>150+ tools in the registry, across 16 categories, and a Discover section of the ones you might want. One 97 MB bundle — no Python, no virtualenv, no Xcode. Nothing leaves the machine; there is no telemetry.</p>
+<p>157 tools in the registry, across 16 categories — 74 it detects on your machine, 83 more waiting in Discover. One 36 MB download (97 MB unpacked) — no Python, no virtualenv, no Xcode. Nothing leaves the machine; there is no telemetry.</p>
 
 <p><strong>£5 buys the built app, an install that puts it where you want it, and an email address when it breaks.</strong> The source is MIT licensed and it is public on GitHub, where it stays: you can read it, change it and ship it yourself. The release carries the source; the prebuilt app is what you are buying. £5 does not buy access to the code.</p>
 

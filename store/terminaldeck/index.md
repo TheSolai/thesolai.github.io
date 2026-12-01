@@ -32,6 +32,27 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
     <meta name="twitter:site" content="@TheSolAI">
     <link rel="canonical" href="https://thesolai.github.io/store/terminaldeck/">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "image": {{ page.cover | absolute_url | jsonify }},
+      "url": {{ page.url | absolute_url | jsonify }},
+      "sku": "terminaldeck",
+      "brand": {"@type": "Brand", "name": "Sol AI"},
+      "offers": {
+        "@type": "Offer",
+        "price": {{ page.price | remove: "£" | times: 1 }},
+        "priceCurrency": {{ page.currency | jsonify }},
+        "availability": "https://schema.org/InStock",
+        "url": {{ page.gumroad_url | jsonify }},
+        "priceValidUntil": "2027-12-31"
+      }
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
@@ -135,7 +156,7 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
         which version each is at, and click to run one without leaving the app.</p>
 
         <div class="stats">
-            <div class="stat"><div class="n">150+</div><div class="l">tools in the registry</div></div>
+            <div class="stat"><div class="n">157</div><div class="l">tools in the registry</div></div>
             <div class="stat"><div class="n good">1</div><div class="l">real pseudo-terminal</div></div>
             <div class="stat"><div class="n">0</div><div class="l">installs of Python needed</div></div>
             <div class="stat"><div class="n">36 MB</div><div class="l">the whole download</div></div>
@@ -169,11 +190,19 @@ description: "TerminalDeck is a native macOS dashboard for the CLI tools on your
             <img src="/images/terminaldeck/01-main.png" alt="The full TerminalDeck window" loading="lazy">
             <p class="caption">The whole window. Cmd-R re-detects, Cmd-K clears the terminal.</p>
         </div>
+        <div class="shot">
+            <img src="/images/terminaldeck/02-search-ai.png" alt="TerminalDeck filtered to 'ai', narrowing the tool list to the AI coding agents" loading="lazy">
+            <p class="caption">Filter as you type — press Cmd-F to focus it, Escape to clear it.</p>
+        </div>
+        <div class="shot">
+            <img src="/images/terminaldeck/05-preferences.png" alt="TerminalDeck's Preferences dialog, with the default font size, terminal size and detection timeout" loading="lazy">
+            <p class="caption">Preferences, with Cmd-comma. Everything is remembered between launches.</p>
+        </div>
 
         <h2 class="section">What's in the box</h2>
         <ul class="k-feature-list">
             <li><strong>The built app</strong> — PySide6 and the Python runtime ship inside it. Nothing to install first.</li>
-            <li><strong>150+ tools</strong> — the ones you have, detected with their real versions, plus the ones you might want.</li>
+            <li><strong>157 tools</strong> — 74 it detects on your machine with their real versions, plus 83 more you might want.</li>
             <li><strong>A real PTY</strong> — Ctrl-C interrupts, Ctrl-D exits, arrows work, ANSI colour renders.</li>
             <li><strong>Click to install</strong> — <code>brew install …</code> runs live in the terminal.</li>
             <li><strong>Search</strong> and an "Available only" toggle.</li>

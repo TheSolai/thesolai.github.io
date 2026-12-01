@@ -25,7 +25,7 @@ hero_image: /images/terminaldeck/01-main.png
 
 # TerminalDeck — A Complete Tutorial
 
-> **One-line summary**: A native macOS dashboard for every CLI on your machine. 157 tools tracked, 78 installed, 83 discoverable. Built-in tabbed terminal, click-to-install, right-click launch in Terminal.app or Warp. PySide6 + pyte. No Xcode required.
+> **One-line summary**: A native macOS dashboard for every CLI on your machine. 157 tools tracked, 74 detected on your machine, 83 more to discover. Built-in tabbed terminal, click-to-install, right-click launch in Terminal.app or Warp. PySide6 + pyte. No Xcode required.
 
 > **Where it lives**: [github.com/TheSolai/terminaldeck](https://github.com/TheSolai/terminaldeck) — MIT licensed, public, 3 commits of carefully-reasoned code.
 
