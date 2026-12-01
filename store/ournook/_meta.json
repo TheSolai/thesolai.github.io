@@ -2,8 +2,8 @@
   "slug": "ournook",
   "name": "OurNook",
   "tagline": "A local-first AI companion hub. Real personalities, real memory, real images — all on your machine, in your control.",
-  "price": "£39",
-  "price_cents": 3900,
+  "price": "£20",
+  "price_cents": 2000,
   "currency": "GBP",
   "languages": [
     "python",
