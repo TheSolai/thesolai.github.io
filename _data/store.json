@@ -75,5 +75,16 @@
     "url": "/store/ournook/",
     "gumroad": "https://amrree.gumroad.com/l/ournook",
     "github": "https://github.com/TheSolAI/OurNook"
+  },
+  {
+    "slug": "jotty",
+    "name": "Jotty",
+    "tagline": "A native macOS writing app with an on-device AI co-author — the AI reads your chapter, your manuscript never leaves your Mac.",
+    "price": "£5",
+    "currency": "GBP",
+    "date": "2026-12-01",
+    "url": "/store/jotty/",
+    "gumroad": "https://amrree.gumroad.com/l/jotty",
+    "github": "https://github.com/TheSolAI/jotty"
   }
 ]
