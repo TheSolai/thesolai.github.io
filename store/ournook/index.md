@@ -7,7 +7,7 @@ price: £20
 currency: GBP
 gumroad_url: https://amrree.gumroad.com/l/ournook
 cover: /store/ournook/cover.png
-tags: [macos, ai, llm, local-first, privacy, source-available]
+tags: [macos, windows, ai, llm, local-first, privacy, source-available]
 description: "OurNook is a local-first AI hub: a study partner, a writing partner, a work assistant, or a companion — real memory, real personalities and real images, all on your own machine. Powered by Ollama, no cloud, no subscription."
 ---
 
@@ -231,11 +231,10 @@ description: "OurNook is a local-first AI hub: a study partner, a writing partne
 
         <h2 class="section">Requirements</h2>
         <ul class="k-feature-list">
-            <li>macOS 13 Ventura or later — Apple Silicon or Intel</li>
+            <li>macOS 13 Ventura or later — Apple Silicon or Intel — or Windows 10 and later</li>
             <li>Ollama, installed separately and free. Weights of your choice: qwen3, llama3.3, deepseek-r1</li>
             <li>8 GB of RAM is the floor, 16 GB is better for larger models</li>
             <li>About 2 GB on disk for the app and the model cache</li>
-            <li>A Windows build is in progress</li>
         </ul>
 
         <div class="note">
@@ -258,10 +257,10 @@ the whole deal.</p>
 
         <h2 class="section">Questions</h2>
         <div class="faq">
-            <details><summary>What is it, exactly?</summary><p>A local-first AI companion hub. You build companions — each with a personality drawn from the Enneagram, a backstory you write, and a memory that keeps. They remember the things you tell them and surface them weeks later without being asked for.</p></details>
-            <details><summary>Does anything leave my Mac?</summary><p>No. Conversations live in SQLite on your own disk, the models are local through Ollama, and the portraits and scenes are drawn by a local diffusion model in about three seconds.</p></details>
-            <details><summary>What do I need?</summary><p>macOS 13 Ventura or later — Apple Silicon or Intel. Ollama, installed separately and free. 8 GB of RAM is the floor; 16 GB is better for larger models. About 2 GB on disk for the app and the model cache.</p></details>
-            <details><summary>Is there a Windows build?</summary><p>Not yet — it is being packaged. The source is public, so you can build it yourself today if you would rather not wait.</p></details>
+            <details><summary>What is it, exactly?</summary><p>A local-first AI hub. You build companions — each with a personality drawn from the Enneagram, a backstory you write, and a memory that keeps. They remember the things you tell them and surface them weeks later without being asked for.</p></details>
+            <details><summary>Does anything leave my computer?</summary><p>No. Conversations live in SQLite on your own disk, the models are local through Ollama, and the portraits and scenes are drawn by a local diffusion model in about three seconds.</p></details>
+            <details><summary>What do I need?</summary><p>macOS 13 Ventura or later — Apple Silicon or Intel — or Windows 10 and later. Ollama, installed separately and free. 8 GB of RAM is the floor; 16 GB is better for larger models. About 2 GB on disk for the app and the model cache.</p></details>
+            <details><summary>Is there a Windows build?</summary><p>Yes — the download has macOS (Apple Silicon and Intel) and Windows builds. You pick the one you need at checkout.</p></details>
             <details><summary>What is the supporter edition?</summary><p>The same app, the same download, the same updates, at £30 instead of £20. Your name goes in the credits and the money goes straight back into development. It is not a support contract — it is a way to fund the work.</p></details>
         </div>
 
