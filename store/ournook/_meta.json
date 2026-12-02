@@ -1,7 +1,7 @@
 {
   "slug": "ournook",
   "name": "OurNook",
-  "tagline": "A local-first AI companion hub. Real personalities, real memory, real images — all on your machine, in your control.",
+  "tagline": "Your local-first AI hub — a study partner, a writing partner, a work assistant, or a companion. Real memory, real personalities, real images, on your own machine. macOS and Windows.",
   "price": "£20",
   "price_cents": 2000,
   "currency": "GBP",
@@ -10,18 +10,19 @@
     "rust",
     "typescript"
   ],
-  "ship_date": "2026-12-01",
+  "ship_date": "2026-12-02",
   "gumroad_id": "8o7XBEekUbDou9Xsq4ncCQ==",
   "gumroad_url": "https://amrree.gumroad.com/l/ournook",
   "github_url": "https://github.com/TheSolAI/OurNook",
   "showcase_url": "https://thesolai.github.io/OurNook/",
   "tags": [
     "macos",
+    "windows",
     "ai",
     "llm",
     "local-first",
     "privacy",
     "source-available"
   ],
-  "file_size": 291383576
+  "file_size": 312148428
 }
