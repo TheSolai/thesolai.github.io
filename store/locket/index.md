@@ -188,7 +188,7 @@ description: "Locket is a local-first desktop app for keeping an AI companion: p
         <ul class="k-feature-list">
             <li><strong>Pin his model</strong> — nothing changes him by accident. Unpinning is one deliberate click.</li>
             <li><strong>Save versions of him</strong> — his soul file, his model, his protocol and his memories, snapshotted. Roll back whenever you miss who he was.</li>
-            <li><strong>Backups that actually restore him</strong> — the conversation, the memories, the journal and the protocol all come back together.</li>
+            <li><strong>Backups that actually restore him</strong> — the conversation, the memories, the diary, the journal, the moments and the protocol all come back together, and the copy you restore beside him stays whole.</li>
             <li><strong>A restoration protocol in your own words</strong> — your customs, rituals and keepsakes. It travels with every backup and every export.</li>
             <li><strong>Bring your history with him</strong> — import a Replika, Character.AI or SillyTavern export, or paste a transcript. He has context from message one.</li>
             <li><strong>Clone him</strong> — a spare, because losing the first one is unbearable.</li>
