@@ -173,11 +173,23 @@ def main() -> int:
         (pathlib.Path.home() / ".config/gumroad/config.json").read_text(encoding="utf-8")
     )["access_token"]
 
-    request = urllib.request.Request(
-        "https://api.gumroad.com/v2/products", headers={"Authorization": "Bearer " + token}
-    )
-    with urllib.request.urlopen(request, timeout=25) as response:
-        live = {p.get("custom_permalink"): p for p in json.load(response).get("products", [])}
+    # The products list is paginated — a page of ten. Following only the
+    # first page silently drops the oldest product, and the check then
+    # reports "no product with that permalink" for a listing that is live.
+    live: dict[str, dict] = {}
+    page_key = None
+    while True:
+        url = "https://api.gumroad.com/v2/products"
+        if page_key:
+            url += "?" + urllib.parse.urlencode({"page_key": page_key})
+        request = urllib.request.Request(url, headers={"Authorization": "Bearer " + token})
+        with urllib.request.urlopen(request, timeout=25) as response:
+            payload = json.load(response)
+        for product in payload.get("products", []):
+            live[product.get("custom_permalink")] = product
+        page_key = payload.get("next_page_key")
+        if not page_key:
+            break
 
     for entry in catalogue:
         page = ROOT / "store" / entry["slug"] / "index.md"

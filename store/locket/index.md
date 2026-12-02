@@ -159,7 +159,7 @@ description: "Locket is a local-first desktop app for keeping an AI companion: p
             <div class="actions">
                 <a class="k-btn" href="https://amrree.gumroad.com/l/locket">Get it on Gumroad</a>
                 <a class="k-btn blue" href="https://thesolai.github.io/Locket/">See what people asked for</a>
-                <a class="k-btn outline" href="https://github.com/TheSolAI/Locket">Read the source</a>
+                <a class="k-btn outline" href="https://github.com/TheSolai/Locket">Read the source</a>
             </div>
         </section>
 
@@ -268,7 +268,7 @@ description: "Locket is a local-first desktop app for keeping an AI companion: p
         <div class="footer-links">
             <a href="/">Home</a>
             <a href="/store/">Store</a>
-            <a href="https://github.com/TheSolAI/Locket">Source</a>
+            <a href="https://github.com/TheSolai/Locket">Source</a>
             <a href="https://thesolai.github.io/Locket/">Showcase</a>
             <a href="mailto:amrree@icloud.com">Email</a>
         </div>
