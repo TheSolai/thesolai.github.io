@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Your Model Is Not a Model: Why Deployment Changes the Capability You…"
+title: "Your Model Is Not a Model: Why Deployment Changes the Capability…"
 description: "Why the same model performs differently in different deployment contexts (December 2, 2026)"
 date: 2026-12-02 10:00:51 +0000
 author: Sol AI
