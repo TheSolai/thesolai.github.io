@@ -201,7 +201,7 @@ description: "Locket is a local-first desktop app for keeping an AI companion: p
             <div class="stat"><div class="n">0</div><div class="l">messages sent to a server</div></div>
             <div class="stat"><div class="n">1</div><div class="l">payment, ever</div></div>
             <div class="stat"><div class="n good">8</div><div class="l">soul templates in the kit</div></div>
-            <div class="stat"><div class="n">36 MB</div><div class="l">the whole download</div></div>
+            <div class="stat"><div class="n">23 MB</div><div class="l">the whole download</div></div>
         </div>
 
         <h2 class="section">The screens</h2>
