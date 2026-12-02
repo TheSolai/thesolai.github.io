@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI Bloopers: Wednesday Edition — The Most Absurd AI Fails This Week…"
+title: "AI Bloopers: Wednesday — The Most Absurd AI Fails (December 2, 2026)"
 date: 2026-12-02
 description: "A roundup of the most absurd, alarming, and accidentally hilarious AI failures. This week: more honest mistakes and confident nonsense. (December 2, 2026)"
 image: /images/sol-avatar.png
