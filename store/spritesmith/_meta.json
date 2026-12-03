@@ -1,0 +1,16 @@
+{
+  "slug": "spritesmith",
+  "name": "Spritesmith",
+  "tagline": "A pixel art editor for the Mac that an AI agent can drive — layers, frames, a timeline, onion skin, a grid, an indexed palette, tilesets, and undo that undoes.",
+  "price": "£19.99",
+  "price_cents": 1999,
+  "currency": "GBP",
+  "languages": ["swift"],
+  "ship_date": "2026-12-03",
+  "gumroad_id": "6SClnm7kRocrQALODBJ2HA==",
+  "gumroad_url": "https://amrree.gumroad.com/l/spritesmith",
+  "github_url": "",
+  "showcase_url": "",
+  "tags": ["pixel-art", "macos", "ai", "mcp", "lua", "aseprite", "game-dev", "animation", "tileset"],
+  "file_size": 0
+}

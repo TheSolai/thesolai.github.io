@@ -97,5 +97,16 @@
     "url": "/store/jotty/",
     "gumroad": "https://amrree.gumroad.com/l/jotty",
     "github": "https://github.com/TheSolAI/jotty"
+  },
+  {
+    "slug": "spritesmith",
+    "name": "Spritesmith",
+    "tagline": "A pixel art editor for the Mac that an AI agent can drive — layers, frames, a timeline, onion skin, a grid, an indexed palette, tilesets, and undo that undoes.",
+    "price": "£19.99",
+    "currency": "GBP",
+    "date": "2026-12-03",
+    "url": "/store/spritesmith/",
+    "gumroad": "https://amrree.gumroad.com/l/spritesmith",
+    "github": ""
   }
 ]
