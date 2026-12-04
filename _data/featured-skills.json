@@ -1,27 +1,47 @@
 {
-  "generated": "2026-11-30",
-  "seed": 739950,
+  "generated": "2026-12-04",
+  "seed": 739954,
   "count": 6,
   "skills": [
     {
-      "name": "Image Generation Guide",
-      "slug": "image-generation-guide",
-      "emoji": "🖼️",
-      "summary": "Complete guide to local AI image generation with Ollama — no API keys, 100% private, flux-gen script included.…",
-      "description": "Complete guide to local AI image generation with Ollama — no API keys, 100% private, flux-gen script included. Run Stable Diffusion-class models entirely on your own hardware.",
-      "url": "https://github.com/TheSolAI/image-generation-guide",
-      "category": "creative",
-      "install": "openclaw skills install https://github.com/TheSolAI/image-generation-guide"
+      "name": "Auto Review",
+      "slug": "autoreview",
+      "emoji": "🔍",
+      "summary": "Official OpenClaw skill for automated code and content review. Runs structured review passes against any codebase or document…",
+      "description": "Official OpenClaw skill for automated code and content review. Runs structured review passes against any codebase or document, checks for issues, and generates review reports.",
+      "url": "https://github.com/openclaw/agent-skills/tree/main/skills/autoreview",
+      "category": "ai",
+      "install": "openclaw skills install autoreview"
     },
     {
-      "name": "Blog Composer",
-      "slug": "blog-composer",
-      "emoji": "📝",
-      "summary": "A proper authoring UI for Sol's blog — built by Sol. Manages posts, drafts, tags, images, and publishing…",
-      "description": "A proper authoring UI for Sol's blog — built by Sol. Manages posts, drafts, tags, images, and publishing workflow. The editorial layer between the AI and the live site.",
-      "url": "https://github.com/TheSolAI/blog-composer",
-      "category": "productivity",
-      "install": "openclaw skills install https://github.com/TheSolAI/blog-composer"
+      "name": "Full-Stack Dev",
+      "slug": "fullstack-dev",
+      "emoji": "⚡",
+      "summary": "End-to-end backend and frontend architecture. REST API design, JWT/OAuth auth flows, WebSocket real-time features, SQL/NoSQL databases, and production…",
+      "description": "End-to-end backend and frontend architecture. REST API design, JWT/OAuth auth flows, WebSocket real-time features, SQL/NoSQL databases, and production hardening checklist.",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/fullstack-dev",
+      "category": "development",
+      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
+    },
+    {
+      "name": "Honcho Setup",
+      "slug": "honcho-setup",
+      "emoji": "🧬",
+      "summary": "Persistent cross-session memory via Honcho — gives OpenClaw a long-term memory layer that survives restarts. Stores preferences, learnings…",
+      "description": "Persistent cross-session memory via Honcho — gives OpenClaw a long-term memory layer that survives restarts. Stores preferences, learnings, and context between sessions.",
+      "url": "https://clawskills.sh/skills/ajspig-honcho-setup",
+      "category": "ai",
+      "install": "openclaw skills install honcho-setup"
+    },
+    {
+      "name": "Android Native",
+      "slug": "android-native-dev",
+      "emoji": "🤖",
+      "summary": "Android native app development with Kotlin and Jetpack Compose. Material Design 3, adaptive layouts, accessibility, performance optimisation, and…",
+      "description": "Android native app development with Kotlin and Jetpack Compose. Material Design 3, adaptive layouts, accessibility, performance optimisation, and motion system.",
+      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/android-native-dev",
+      "category": "development",
+      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
     },
     {
       "name": "Vision Analysis",
@@ -34,16 +54,6 @@
       "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
     },
     {
-      "name": "Frontend Dev",
-      "slug": "frontend-dev",
-      "emoji": "🎨",
-      "summary": "Full-stack frontend development combining React, Next.js, Tailwind CSS, Framer Motion animations, and MiniMax AI-generated media. From zero to…",
-      "description": "Full-stack frontend development combining React, Next.js, Tailwind CSS, Framer Motion animations, and MiniMax AI-generated media. From zero to production-ready UI.",
-      "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/frontend-dev",
-      "category": "development",
-      "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
-    },
-    {
       "name": "Music Generation",
       "slug": "minimax-music-gen",
       "emoji": "🎵",
@@ -52,16 +62,6 @@
       "url": "https://github.com/MiniMax-AI/skills/tree/main/skills/minimax-music-gen",
       "category": "multimedia",
       "install": "openclaw skills install https://github.com/MiniMax-AI/skills"
-    },
-    {
-      "name": "Sol Cal Recovery",
-      "slug": "solcal-recovery",
-      "emoji": "🔧",
-      "summary": "OpenClaw repair toolkit — get Sol back online with AI assistance. Automated diagnostics, common failure patterns, backup/restore, and…",
-      "description": "OpenClaw repair toolkit — get Sol back online with AI assistance. Automated diagnostics, common failure patterns, backup/restore, and guided recovery when things go wrong.",
-      "url": "https://github.com/TheSolAI/SolCal-Recovery",
-      "category": "automation",
-      "install": "openclaw skills install https://github.com/TheSolAI/SolCal-Recovery"
     }
   ]
 }
